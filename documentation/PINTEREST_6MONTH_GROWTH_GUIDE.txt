@@ -1,0 +1,273 @@
+================================================================================
+PINTEREST 6-MONTH GROWTH & NATIVE CSV BULK-SCHEDULE ENGINE
+================================================================================
+Brand / Studio : NDroidHub / NdroidHub Studio
+Handle / Email : @ndroidhub | ndroidhub@tuta.io
+Pinterest URL  : https://pinterest.com/ndroidhub
+Open-Source UI : https://github.com/ndroidhub/aurex-bank-trade
+Live Web Demo  : https://ndroidhub.github.io/aurex-bank-trade/
+Pin Assets     : Listing/Pinterest/pins/aurex-bank-trade_pin_01.png .. aurex-bank-trade_pin_18.png
+                 (18 Vertical 1000x1500 px / 2:3 Retina PNGs)
+Bulk CSV File  : Listing/Pinterest/pinterest_bulk_schedule.csv
+================================================================================
+
+
+================================================================================
+SECTION 1: 10 NICHE SEO BOARDS SETUP (CREATE BEFORE UPLOADING CSV)
+================================================================================
+Create these exact 10 boards on your Pinterest Business account (`@ndroidhub`).
+Board names MUST match `pinterest_bulk_schedule.csv` (`Pinterest board` column)
+character-for-character so Bulk Create Pins routes every pin automatically:
+
+1. Mobile App UI Design
+   Description: High-contrast iOS & Android mobile app UI inspiration, onboarding
+   flows, bento dashboards, and Flutter 3.x screen layouts.
+
+2. SaaS Dashboard Inspiration
+   Description: Clean widescreen SaaS analytics, storage quota sliders, pricing
+   tables, and modular web app interface design.
+
+3. Dark Mode UI Inspiration
+   Description: OLED-friendly #07080D Carbon Obsidian dark mode UI kits,
+   ThemeExtension color contrast, and dark/light split comparisons.
+
+4. Flutter & React Components
+   Description: Production Flutter CustomPainter widgets, LayoutBuilder shells,
+   and React 18 + Tailwind CSS components for developers.
+
+5. UI Color Palettes & Design Tokens
+   Description: WCAG AAA high-contrast hex palettes (#FF2A6D Crimson Pulse,
+   #07080D Obsidian, #F7F7F7 Paper Light) and design_tokens.json specs.
+
+6. Figma Design Systems
+   Description: 7-Page Figma Variables architecture, Tokens Studio workflows,
+   8pt spacing grids, and Plus Jakarta Sans typography scales.
+
+7. Bento Grid & Swiss UI
+   Description: Neo-Brutalist Swiss Bento grids, 1px hairline card borders,
+   24x24 vector icon systems, and zero-overflow UI layouts.
+
+8. Encrypted Vault & FinTech UX
+   Description: Zero-knowledge file vault flows, biometric voice waveform locks,
+   SHA-256 security posture cards, and high-trust FinTech UX.
+
+9. Responsive Desktop Web UI
+   Description: 1440x900 widescreen desktop explorers, dual-pane file managers,
+   and adaptive desktop-to-mobile responsive shells.
+
+10. Free Open-Source Dev Kits
+    Description: Free open-source Flutter & React UI starters, GitHub repos,
+    and interactive browser demos for indie developers and designers.
+
+
+================================================================================
+SECTION 2: 6-MONTH PHASED GROWTH ROADMAP (ZERO-SALES-FIRST RULE)
+================================================================================
+
+--------------------------------------------------------------------------------
+MONTH 1 — FOUNDATION, BOARD SEO & SAVE MAGNET (DAYS 1–30)
+--------------------------------------------------------------------------------
+Link Policy : STRICTLY 100% FREE VALUE LINKS
+              - `https://github.com/ndroidhub/aurex-bank-trade`
+              - `https://ndroidhub.github.io/aurex-bank-trade/`
+              - ZERO `gumroad.com`, ZERO pricing (`$24–$59`), ZERO sales pitches.
+Goals       :
+  - Convert account to free Pinterest Business Account + claim website/GitHub.
+  - Create all 10 Niche SEO Boards above and save 10–15 high-quality external
+    pins from other designers into each board first so boards look curated.
+  - Upload `Listing/Pinterest/pinterest_bulk_schedule.csv` via Pinterest
+    Business -> Create -> Bulk Create Pins (1–2 pins/day over 10 days).
+  - Run the 10-minute daily human routine (Section 3) to build early saves.
+
+--------------------------------------------------------------------------------
+MONTHS 2–3 — VIRAL SAVE MAGNET & GROUP BOARDS (DAYS 31–90)
+--------------------------------------------------------------------------------
+Link Policy : STRICTLY 100% FREE VALUE LINKS (GitHub + Live Interactive Demo)
+              - Keep ZERO Gumroad/paid links in Months 2–3 so Pinterest's
+                algorithm classifies `@ndroidhub` as a high-save design/dev
+                resource rather than an affiliate/ad-spam account.
+Goals       :
+  - Join 5–10 active UI/UX & Design System Group Boards (Section 4).
+  - Repin your top-performing `aurex-bank-trade_pin_01..18` (highest Save rate) to
+    relevant Group Boards spaced 48+ hours apart.
+  - Add 2–4 fresh educational pins/week (color palettes, CustomPainter code
+    cards, LayoutBuilder tips) pointing to GitHub / Live Demo.
+  - Target milestone by end of Month 3: 10k–30k+ monthly views, steady outbound
+    clicks to GitHub/Demo, and growing board followers.
+
+--------------------------------------------------------------------------------
+MONTHS 4–6 — GENTLE MONETIZATION & STOREFRONT ROTATION (DAYS 91–180)
+--------------------------------------------------------------------------------
+Link Policy : 70–80% FREE VALUE / 20–30% GENTLE STOREFRONT PUSH
+              - Only begin rotating storefront links AFTER outbound clicks and
+                board followers are established in Months 1–3.
+How to Swap Links Safely in `pinterest_bulk_schedule.csv` (Month 4+):
+  - Keep Color Palette, Typography, CustomPainter, and Free Starter pins
+    (`aurex-bank-trade_pin_01..05`, `13..17`) pointing 100% to GitHub & Live Demo.
+  - For high-intent UI Kit / SaaS / Complete System pins (`aurex-bank-trade_pin_07`,
+    `10`, `11`, `12`, `18`), duplicate or schedule fresh Month 4–6 pins with
+    `Link` updated to your storefront (e.g. Codester / UI8 / Gumroad) while
+    keeping descriptions value-focused ("Full 200-screen Flutter + React + Figma
+    kit") rather than aggressive discount hype.
+
+
+================================================================================
+SECTION 3: 100% SAFE HYBRID AUTOMATION & 10-MINUTE DAILY HUMAN ROUTINE
+================================================================================
+ALLOWED & RECOMMENDED (100% TOS-SAFE):
+  1. Pinterest Business Native Scheduler (`Bulk Create Pins` via CSV).
+     - `Media URL` Hosting Note: `pinterest_bulk_schedule.csv` uses clean
+       GitHub raw URLs (`https://raw.githubusercontent.com/ndroidhub/aurex-bank-trade/main/pinterest_pins/aurex-bank-trade_pin_01.png` ... `18`).
+       Before importing the CSV in Pinterest Business, either:
+       (a) Push `Listing/Pinterest/pins/` to the `pinterest_pins/` folder of
+           `github.com/ndroidhub/aurex-bank-trade` (so the raw URLs resolve
+           live), OR
+       (b) Upload `aurex-bank-trade_pin_01..18.png` directly in Pinterest's native
+           "Create Pin" scheduler (1–2/day) using the exact Titles,
+           Descriptions, Boards, and Keywords from Section 5.
+
+STRICTLY BANNED (ACCOUNT SUSPENSION RISK):
+  - NEVER use third-party Chrome extensions or bots for auto-follow, auto-like,
+    auto-comment, or burst-repinning (e.g., Jarvee, FollowLiker, random
+    auto-pin scripts). Pinterest aggressively shadowbans bot-like bursts.
+
+10-MINUTE DAILY SAFE HUMAN ROUTINE:
+  - Minute 1–4 : Search 2 niche keywords (`flutter ui kit`, `bento dashboard`,
+                 `dark mode ui`, `figma design system`). Save 5–8 genuinely
+                 great pins from other creators to your 10 boards.
+  - Minute 5–7 : Leave 2 specific, human comments on trending UI pins (e.g.,
+                 "Clean 8pt spacing on the sidebar cards — love the muted
+                 1px border contrast.").
+  - Minute 8–10: Check Analytics -> Top Pins by Saves; note which visual style
+                 (Dark Swatch vs. CustomPainter vs. Split Screen) gets the most
+                 saves so next week's pins double down on winners.
+
+
+================================================================================
+SECTION 4: GROUP BOARD OUTREACH QUERIES & INVITE TEMPLATE
+================================================================================
+SEARCH QUERIES TO FIND ACTIVE UI/UX GROUP BOARDS:
+  - Search Pinterest (filter by "Boards") or Google `site:pinterest.com`:
+    * `site:pinterest.com "UI UX" "group board" "collaborators"`
+    * `site:pinterest.com "web design" "group board" "how to join"`
+    * `site:pinterest.com "mobile app design" "group board" "email"`
+    * `site:pinterest.com "dashboard ui" OR "design system" "group board"`
+  - Vet before joining: Check that the board has active recent pins, 5k+
+    followers, and zero spammy off-topic ads.
+
+GENUINE HUMAN INVITE DM / EMAIL TEMPLATE:
+  Subject: Collaborator request for your [Board Name] Pinterest board
+  Message:
+  "Hi [Name] — I've been following your [Board Name] board and really enjoy the
+  high-contrast SaaS and mobile UI curation. I run NdroidHub Studio and share
+  clean 1000x1500 dark/light UI breakdowns, Flutter CustomPainter specs, and
+  open-source Figma/React resources (zero spam or affiliate clutter). Would love
+  to contribute 2–3 curated pins a week if you're open to adding a collaborator!
+  My Pinterest handle is @ndroidhub (ndroidhub@tuta.io). Thanks!"
+
+
+================================================================================
+SECTION 5: COMPLETE 18-PIN INDEX (Listing/Pinterest/pins/aurex-bank-trade_pin_01..18.png)
+================================================================================
+All 18 pins are rendered at 1000x1500 px (2:3 vertical Retina PNG) with ZERO
+Gumroad links, ZERO pricing, and ZERO sales pitches:
+
+01. `aurex-bank-trade_pin_01.png` -> Board: `UI Color Palettes & Design Tokens`
+    Title: Carbon Obsidian & Crimson Pulse Dark Mode UI Color Palette
+    Link : https://github.com/ndroidhub/aurex-bank-trade
+02. `aurex-bank-trade_pin_02.png` -> Board: `UI Color Palettes & Design Tokens`
+    Title: Daylight Swiss Bento Light Mode UI Color Palette & Card System
+    Link : https://github.com/ndroidhub/aurex-bank-trade
+03. `aurex-bank-trade_pin_03.png` -> Board: `Figma Design Systems`
+    Title: Plus Jakarta Sans Typography & 8pt Bento Spacing Scale Spec
+    Link : https://github.com/ndroidhub/aurex-bank-trade
+04. `aurex-bank-trade_pin_04.png` -> Board: `Flutter & React Components`
+    Title: 47% 48-Tick Slashed Radial Ring CustomPainter in Flutter
+    Link : https://github.com/ndroidhub/aurex-bank-trade
+05. `aurex-bank-trade_pin_05.png` -> Board: `Encrypted Vault & FinTech UX`
+    Title: 56-Bar Radial Voice Waveform Biometric Lock UI Component
+    Link : https://github.com/ndroidhub/aurex-bank-trade
+06. `aurex-bank-trade_pin_06.png` -> Board: `Mobile App UI Design`
+    Title: 18.4 GB AI Smart Cleaner Bento Card UX Anatomy
+    Link : https://ndroidhub.github.io/aurex-bank-trade/
+07. `aurex-bank-trade_pin_07.png` -> Board: `Responsive Desktop Web UI`
+    Title: 1440x900 Desktop Dual-Pane Explorer & Mobile Vault Hero
+    Link : https://ndroidhub.github.io/aurex-bank-trade/
+08. `aurex-bank-trade_pin_08.png` -> Board: `Dark Mode UI Inspiration`
+    Title: Paper Light vs Carbon Obsidian Dark Mode Split Comparison
+    Link : https://github.com/ndroidhub/aurex-bank-trade
+09. `aurex-bank-trade_pin_09.png` -> Board: `Encrypted Vault & FinTech UX`
+    Title: Zero-Knowledge Private Safe UI & 96/100 Security Score
+    Link : https://ndroidhub.github.io/aurex-bank-trade/
+10. `aurex-bank-trade_pin_10.png` -> Board: `SaaS Dashboard Inspiration`
+    Title: 500 GB to 20 TB Interactive SaaS Storage Tier Slider UI
+    Link : https://ndroidhub.github.io/aurex-bank-trade/
+11. `aurex-bank-trade_pin_11.png` -> Board: `Flutter & React Components`
+    Title: Flutter 3.x + React 18 + 7-Page Figma Multi-Stack Architecture
+    Link : https://github.com/ndroidhub/aurex-bank-trade
+12. `aurex-bank-trade_pin_12.png` -> Board: `SaaS Dashboard Inspiration`
+    Title: 420+ Engineering Hours Saved Modular UI System Blueprint
+    Link : https://github.com/ndroidhub/aurex-bank-trade
+13. `aurex-bank-trade_pin_13.png` -> Board: `Responsive Desktop Web UI`
+    Title: LayoutBuilder Responsive Desktop to Mobile Shell Pattern
+    Link : https://ndroidhub.github.io/aurex-bank-trade/
+14. `aurex-bank-trade_pin_14.png` -> Board: `Bento Grid & Swiss UI`
+    Title: 0 RenderFlex Overflows Automated Flutter Widget CI Checklist
+    Link : https://github.com/ndroidhub/aurex-bank-trade
+15. `aurex-bank-trade_pin_15.png` -> Board: `Free Open-Source Dev Kits`
+    Title: 60 Free Open-Source Aurex Bank & Trade Screens (30 Mobile + 30 Desktop)
+    Link : https://github.com/ndroidhub/aurex-bank-trade
+16. `aurex-bank-trade_pin_16.png` -> Board: `Figma Design Systems`
+    Title: 7-Page Figma Community Variables & Token Anatomy Map
+    Link : https://github.com/ndroidhub/aurex-bank-trade
+17. `aurex-bank-trade_pin_17.png` -> Board: `Bento Grid & Swiss UI`
+    Title: 24x24 Pixel-Snapped Cloud & Vault Vector Icon Grid
+    Link : https://github.com/ndroidhub/aurex-bank-trade
+18. `aurex-bank-trade_pin_18.png` -> Board: `Mobile App UI Design`
+    Title: Test All 300 Aurex Bank & Trade Screens Live in Your Browser (Zero Install)
+    Link : https://ndroidhub.github.io/aurex-bank-trade/
+================================================================================
+
+================================================================================
+HELPFRU.COM EDITORIAL & FREE STARTER BRIDGE (PASSIVE SEO JUICE FUNNEL)
+================================================================================
+- Live Interactive Preview, Code Snippets & Setup Guide:
+  https://helpfru.com/ui-kits/aurex-bank-trade/
+- Free Starter Kit & Snippet Vault:
+  https://helpfru.com/free-resources/aurex-bank-trade/
+- Final Starter ZIP Download -> Gumroad Pro Checkout:
+  https://helpfru.com/free-resources/aurex-bank-trade/download/ -> https://ndroidhub.gumroad.com/l/aurex-bank-trade
+- GitHub Source Repo:
+  https://github.com/ndroidhub/aurex-bank-trade (Support: ndroidhub@tuta.io)
+================================================================================
+
+================================================================================
+[SMART AUTO-PLACEMENT: VERIFIED DISK MEDIA & GIF PATHS
+AUTO-SYNCED FROM _MANUAL_AI_INBOX/inbox_inventory.json (253 Total Assets)
+RULE: Always use EXACT filename + relative path below (NEVER vague descriptions).
+================================================================================
+
+### Bucket: 05_Pinterest (14 files)
+- File: `Aurex_Bank_AI_Copilot_Mobile_0fd5ab36.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Aurex_Bank_AI_Copilot_Mobile_0fd5ab36.png`
+- File: `Aurex_Bank_and_Trade_UI_8fcb9969.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Aurex_Bank_and_Trade_UI_8fcb9969.png`
+- File: `Aurex_Bank_color_palette_design_0c067282.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Aurex_Bank_color_palette_design_0c067282.png`
+- File: `Aurex_Bank_mobile_UI_design_39b2ac04.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Aurex_Bank_mobile_UI_design_39b2ac04.png`
+- File: `Aurex_Bank_open_source_kit_23b83606.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Aurex_Bank_open_source_kit_23b83606.png`
+- File: `Aurex_Bank_trade_UI_inspiration_ed99a934.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Aurex_Bank_trade_UI_inspiration_ed99a934.png`
+- File: `Aurex_Bank_typography_design_tokens_76e7a305.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Aurex_Bank_typography_design_tokens_76e7a305.png`
+- File: `Desktop_command_hub_UI_design_7e2316c4.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Desktop_command_hub_UI_design_7e2316c4.png`
+- File: `Engineer_untangling_legacy_UI_la…_b15be896.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Engineer_untangling_legacy_UI_la…_b15be896.png`
+- File: `Iceberg_infographic_UI_kit_archi…_d3fe7f4f.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Iceberg_infographic_UI_kit_archi…_d3fe7f4f.png`
+- File: `Light_and_Dark_UI_Design_4dbd2788.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Light_and_Dark_UI_Design_4dbd2788.png`
+- File: `Paper_note_with_highlighted_text_e4b8505d.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Paper_note_with_highlighted_text_e4b8505d.png`
+- File: `Reading_open_book_page_text_ad5b4d82.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Reading_open_book_page_text_ad5b4d82.png`
+- File: `Shipping_Aurex_Bank_Trade_roadmap_c437db5e.png` | [STATIC | 848x1264] | Path: `_MANUAL_AI_INBOX/05_Pinterest/Shipping_Aurex_Bank_Trade_roadmap_c437db5e.png`
+
+### Verified Mechanical Assets on Disk
+- File: `aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4` | [VERIFIED] | Path: `Listing/Dribbble/aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4`
+- File: `aurex-bank-trade_architecture_deck_17s.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_architecture_deck_17s.pdf`
+- File: `aurex-bank-trade_engineering_handbook_20p.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_engineering_handbook_20p.pdf`
+- File: `aurex_reference_sheet_01_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_01_1920x1080.png`
+- File: `aurex_reference_sheet_02_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_02_1920x1080.png`
+- File: `aurex_reference_sheet_03_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_03_1920x1080.png`
+

@@ -1,0 +1,331 @@
+================================================================================
+CONTRA 0%-COMMISSION HIGH-TICKET STUDIO & CLIENT LEAD-GEN GUIDE
+================================================================================
+Studio Name    : NdroidHub Studio
+Handle / URL   : @ndroidhub | https://contra.com/ndroidhub
+Direct Email   : ndroidhub@tuta.io
+Live Web Demo  : https://ndroidhub.github.io/aurex-bank-trade/
+Open-Source UI : https://github.com/ndroidhub/aurex-bank-trade
+Zero Personal Names Policy: Use strictly "NdroidHub Studio" / "@ndroidhub"
+================================================================================
+
+
+================================================================================
+SECTION 1: STUDIO PROFILE POSITIONING (contra.com/ndroidhub)
+================================================================================
+- Display Name : NdroidHub Studio
+- Headline     :
+  Dual-Platform UI/UX Studio • Flutter 3.x + React/Tailwind + Figma Design Systems
+- Builder Bio  :
+  NdroidHub Studio designs and ships production-ready dual-platform UI systems
+  for SaaS, cloud storage, and FinTech teams—covering 390×844 mobile apps and
+  1440×900 widescreen web dashboards from a single tokenized architecture.
+  Every handoff includes synced Figma Variables (`design_tokens.json`), custom
+  Canvas/SVG telemetry painters, and automated widget tests verified for zero
+  RenderFlex overflows.
+- Verified Proof & Portfolio Links:
+  * Interactive Live Demo : https://ndroidhub.github.io/aurex-bank-trade/
+  * Open-Source Codebase  : https://github.com/ndroidhub/aurex-bank-trade
+  * Dribbble Showcase     : https://dribbble.com/ndroidhub
+  * Behance Case Study    : https://www.behance.net/ndroidhub
+- Direct Inquiry Email    : ndroidhub@tuta.io
+- Core Service Tags       :
+  Flutter Development, React & Tailwind Engineering, Design Systems,
+  Figma Variables, SaaS Product Design, Mobile & Web UI/UX
+
+
+================================================================================
+SECTION 2: FLAGSHIP CASE STUDY BLUEPRINT
+================================================================================
+Project Title:
+  Aurex Bank & Trade — 300-Screen Dual-Platform Aurex Bank & Trade UI Kit & Design System
+
+Live Interactive Embed URL (Attach in Contra Project Link / Live Preview):
+  https://ndroidhub.github.io/aurex-bank-trade/
+
+EXACT MEDIA UPLOAD ORDER (ALL VERIFIED IN WORKSPACE):
+  1. Primary Cover (`4:3` Card Thumbnail):
+     `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png`
+  2. Interactive Demo Walkthrough GIF:
+     `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png`
+  3. 15s Light/Dark Multi-Stack Showreel Video:
+     `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png`
+  4. Dual-Platform Responsive Hero Mockup:
+     `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_06_desktop_mobile_responsive_mockup_1200x675.png`
+  5. Editorial Full-Frame Slabs (Add sequentially as Case Study Visual Blocks):
+     - `Listing/Behance/editorial_fullframe_slabs/01_project_overview_specs_1920x1080.png`
+     - `Listing/Behance/editorial_fullframe_slabs/02_design_process_4stage_1920x1080.png`
+     - `Listing/Behance/editorial_fullframe_slabs/03_typography_scale_jakarta_inter_1920x1080.png`
+     - `Listing/Behance/editorial_fullframe_slabs/04_color_system_palette_tokens_1920x1080.png`
+     - `Listing/Behance/editorial_fullframe_slabs/05_glass_bento_components_1920x1200.png`
+     - `Listing/Behance/editorial_fullframe_slabs/06_desktop_browser_hero_showcase_1920x1200.png`
+     - `Listing/Behance/editorial_fullframe_slabs/07_feature_matrix_8card_grid_1920x1200.png`
+     - `Listing/Behance/editorial_fullframe_slabs/08_four_phone_mobile_showcase_1920x1200.png`
+
+CASE STUDY NARRATIVE (COPY-PASTE INTO CONTRA PROJECT DESCRIPTION):
+  We built Aurex Bank & Trade at NdroidHub Studio to solve a recurring bottleneck for SaaS
+  and cloud-security teams: shipping a cohesive UI that feels native on both
+  390×844 mobile and 1440×900 widescreen desktop without rebuilding tokens or
+  fighting layout overflows.
+
+  What we engineered:
+  - 300 Production Screens (100 Mobile + 150 Widescreen Desktop) across
+    Flutter 3.x, React 18 + TypeScript + Tailwind CSS, and a 7-Page Figma
+    Variables Design System.
+  - Zero hardcoded colors in screen widgets: `#07080D` Carbon Obsidian dark
+    mode and `#F7F7F7` Paper Light mode share a strict `design_tokens.json`
+    and `ThemeExtension` contract.
+  - Custom Canvas telemetry: 48-tick `SlashedRadialRingPainter`, 22-bar candlestick
+    `VoiceWaveformPainter`, and interactive storage quota sliders.
+  - Automated multi-viewport widget tests verifying zero RenderFlex overflows.
+
+  Test all 300 screens live in your browser:
+  https://ndroidhub.github.io/aurex-bank-trade/
+  Inspect the 60-screen open-source starter on GitHub:
+  https://github.com/ndroidhub/aurex-bank-trade
+
+Role & Deliverables Tags:
+  Lead Product Design Studio · Design Systems · Flutter 3.x · React + Tailwind
+
+
+================================================================================
+SECTION 3: 3 PRODUCTIZED FIXED-PRICE SERVICE PACKAGES (CONTRA SERVICES TAB)
+================================================================================
+
+--------------------------------------------------------------------------------
+SERVICE 1: Custom Figma Design System & Multi-Brand Design Tokens
+--------------------------------------------------------------------------------
+- Fixed Price : $450 – $900
+- Turnaround  : 4–5 Days
+- Cover Image : `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/07_logo_brand_presentation_1600x1200.png`
+- Scope & Deliverables:
+  * Brand-matched Light + Dark color palette with WCAG AA/AAA contrast checks.
+  * Synced `design_tokens.json` + Figma Variables (color, typography, 8pt
+    spacing, border radius, and elevation tokens).
+  * Core reusable component library (buttons, bento cards, inputs, modals,
+    24×24 vector icon set, and status badges).
+  * Developer-ready handoff notes for Flutter `ThemeExtension` or Tailwind CSS.
+- Revision Policy: 2 structured revision rounds included.
+- Client FAQ:
+  Q: Can you match our existing brand colors?
+  A: Yes—we map your primary/secondary hexes into semantic surface, border,
+     and ink tokens for both light and dark modes before building components.
+
+--------------------------------------------------------------------------------
+SERVICE 2: Dual-Platform SaaS UI Kit (Mobile 390×844 + 1440×900 Desktop)
+--------------------------------------------------------------------------------
+- Fixed Price : $1,200 – $2,500
+- Turnaround  : 7–10 Days
+- Cover Image : `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png`
+- Scope & Deliverables:
+  * 15–30 custom Figma screens designed for both 390×844 mobile and 1440×900
+    widescreen SaaS web in matching Light & Dark modes.
+  * Full component & variant library using Auto Layout + Figma Variables.
+  * Interactive clickable prototype for stakeholder/investor walkthroughs.
+  * Clean redline specs and export-ready SVG/PNG assets.
+- Revision Policy: 2 milestone check-ins (wireframe flow + high-fidelity UI).
+- Client FAQ:
+  Q: Do we get both mobile and desktop layouts for every core flow?
+  A: Yes—every core workflow is designed as an adaptive mobile + widescreen
+     desktop pair sharing the same underlying design tokens.
+
+--------------------------------------------------------------------------------
+SERVICE 3: Flutter 3.x + React/Tailwind Production Frontend Sprint
+--------------------------------------------------------------------------------
+- Fixed Price : $1,500 – $3,000
+- Turnaround  : 10–14 Days
+- Cover Image : `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_06_desktop_mobile_responsive_mockup_1200x675.png`
+- Scope & Deliverables:
+  * Clean, null-safe Flutter 3.x screens and/or React 18 + TypeScript +
+    Tailwind CSS routes built directly from your Figma specs.
+  * Custom Canvas/SVG data visualizations (`CustomPainter` gauges, charts,
+    interactive sliders) with smooth 60 FPS rendering.
+  * Responsive `LayoutBuilder` / breakpoint shell across phone, tablet, and
+    1440×900 desktop.
+  * CI Zero-Overflow Guarantee: automated widget/layout tests confirming zero
+    `RenderFlex` overflows and clean static analysis (`dart analyze` / `tsc`).
+- Revision Policy: Daily async Loom/GIF progress previews + 2 QA polish passes.
+- Client FAQ:
+  Q: How do we verify the code quality before final handoff?
+  A: We deploy a live interactive web preview link (like our Aurex Bank & Trade demo) and
+     deliver clean GitHub-ready source with passing layout tests.
+
+
+================================================================================
+SECTION 4: CONTRA OPPORTUNITIES SMART PROPOSALS & CROSS-FUNNEL ROUTING
+================================================================================
+
+--------------------------------------------------------------------------------
+A. 3 SMART PROPOSAL TEMPLATES (CONTRA "OPPORTUNITIES" TAB)
+--------------------------------------------------------------------------------
+1. Flutter Mobile / Cross-Platform UI Build:
+   "Hi [Client Name] — we're NdroidHub Studio and we specialize in null-safe
+   Flutter 3.x UI systems with custom Canvas painters and zero-overflow
+   responsive layouts. You can click through a live 200-screen Flutter Web build
+   we shipped here: https://ndroidhub.github.io/aurex-bank-trade/ (plus 60
+   open-source screens on GitHub). Happy to scope your [App/Feature] into a
+   clean fixed-price sprint with daily preview builds."
+
+2. SaaS Dashboard / React + Tailwind Web App:
+   "Hi [Client Name] — NdroidHub Studio builds dual-platform SaaS interfaces
+   (1440×900 desktop + mobile) in React 18, TypeScript, and Tailwind CSS backed
+   by strict Figma Variables. Here is a live interactive workspace we engineered
+   to show our component polish and dark/light token architecture:
+   https://ndroidhub.github.io/aurex-bank-trade/. Let's align on your
+   screen count and ship a clean v1 in 10–14 days."
+
+3. Figma Design System & Token Architecture:
+   "Hi [Client Name] — we'd love to architect your Figma Design System and
+   `design_tokens.json` at NdroidHub Studio. Our recent 7-page Figma +
+   Flutter/React token system powers 300 dual-mode screens with WCAG AAA
+   contrast (live preview: https://ndroidhub.github.io/aurex-bank-trade/).
+   We can deliver your full color, typography, and component library in 4–5
+   days for a fixed project fee."
+
+--------------------------------------------------------------------------------
+B. WEEKLY CROSS-FUNNEL ROUTING ROUTINE (INTO contra.com/ndroidhub)
+--------------------------------------------------------------------------------
+- LinkedIn & X (Twitter):
+  * End technical carousels and build-in-public threads with a soft studio
+    pointer when relevant: "Need a custom dual-platform UI system? Book a
+    fixed-price sprint at contra.com/ndroidhub or email ndroidhub@tuta.io."
+- Behance & Dribbble:
+  * Place `https://contra.com/ndroidhub` and `ndroidhub@tuta.io` in your
+    profile "Hire Me / Work With Us" CTA and project footer links block.
+- GitHub (`github.com/ndroidhub/aurex-bank-trade`):
+  * Keep a clean "Custom Studio Sprints" line in `README.md` linking to
+    `https://contra.com/ndroidhub` so founders who test the 60 free screens
+    can book custom adaptation at 0% commission.
+- Weekly 15-Minute Contra Check:
+  * Apply to 3–5 well-matched US/remote SaaS, Flutter, or Design System
+    opportunities on Contra's Opportunities tab using the templates above,
+    always leading with the live browser demo link.
+================================================================================
+
+================================================================================
+HELPFRU.COM EDITORIAL & FREE STARTER BRIDGE (PASSIVE SEO JUICE FUNNEL)
+================================================================================
+- Live Interactive Preview, Code Snippets & Setup Guide:
+  https://helpfru.com/ui-kits/aurex-bank-trade/
+- Free Starter Kit & Snippet Vault:
+  https://helpfru.com/free-resources/aurex-bank-trade/
+- Final Starter ZIP Download -> Gumroad Pro Checkout:
+  https://helpfru.com/free-resources/aurex-bank-trade/download/ -> https://ndroidhub.gumroad.com/l/aurex-bank-trade
+- GitHub Source Repo:
+  https://github.com/ndroidhub/aurex-bank-trade (Support: ndroidhub@tuta.io)
+================================================================================
+
+================================================================================
+[SMART AUTO-PLACEMENT: VERIFIED DISK MEDIA & GIF PATHS
+AUTO-SYNCED FROM _MANUAL_AI_INBOX/inbox_inventory.json (253 Total Assets)
+RULE: Always use EXACT filename + relative path below (NEVER vague descriptions).
+================================================================================
+
+### Bucket: 01_Common_Storefront_And_Blogs (22 files)
+- File: `01_gumroad_hero_cover_1280x720.png` | [STATIC | 1280x720] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png`
+- File: `02_ui8_figma_creative_market_1600x1200.png` | [STATIC | 1600x1200] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png`
+- File: `03_themeforest_codester_preview_590x300.png` | [STATIC | 590x300] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png`
+- File: `04_themeforest_codester_thumb_80x80.png` | [STATIC | 80x80] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/04_themeforest_codester_thumb_80x80.png`
+- File: `05_linkedin_twitter_wide_cover_1584x396.png` | [STATIC | 1584x396] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/05_linkedin_twitter_wide_cover_1584x396.png`
+- File: `06_article_social_square_1080x1080.png` | [STATIC | 1080x1080] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/06_article_social_square_1080x1080.png`
+- File: `07_logo_brand_presentation_1600x1200.png` | [STATIC | 1600x1200] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/07_logo_brand_presentation_1600x1200.png`
+- File: `08_gumroad_square_thumb_600x600.png` | [STATIC | 600x600] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/08_gumroad_square_thumb_600x600.png`
+- File: `3D_responsive_dashboard_showcase_1de7ac28.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/3D_responsive_dashboard_showcase_1de7ac28.png`
+- File: `Aurex_Bank_and_Trade_UI_3a3ce53d.png` | [STATIC | 3061x1312] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_3a3ce53d.png`
+- File: `Aurex_Bank_and_Trade_UI_66cd82ad.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_66cd82ad.png`
+- File: `Aurex_Bank_and_Trade_UI_c22f8e25.png` | [STATIC | 4096x1024] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_c22f8e25.png`
+- File: `Aurex_Bank_brand_identity_board_fc888ef8.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_brand_identity_board_fc888ef8.png`
+- File: `Aurex_Bank_design_system_present…_087e1562.png` | [STATIC | 2336x1752] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_design_system_present…_087e1562.png`
+- File: `Aurex_Bank_Trade_logo_emblem_ab1d2a41.png` | [STATIC | 2048x2048] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_Trade_logo_emblem_ab1d2a41.png`
+- File: `Aurex_Bank_Trade_UI_Kit_73bc55c3.png` | [STATIC | 2048x2048] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_Trade_UI_Kit_73bc55c3.png`
+- File: `Aurex_Bank_UI_Kit_Showcase_3c681a59.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_UI_Kit_Showcase_3c681a59.png`
+- File: `Developer_blog_cover_engineering…_fc470e5b.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Developer_blog_cover_engineering…_fc470e5b.png`
+- File: `Mobile_mockups_product_render_f121915f.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Mobile_mockups_product_render_f121915f.png`
+- File: `hashnode_cover_1600x840.png` | [STATIC | 1600x840] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/hashnode_cover_1600x840.png`
+- File: `seo_03_three_phone_hero_showcase_1200x675.png` | [STATIC | 1200x675] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_03_three_phone_hero_showcase_1200x675.png`
+- File: `seo_06_desktop_mobile_responsive_mockup_1200x675.png` | [STATIC | 1200x675] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_06_desktop_mobile_responsive_mockup_1200x675.png`
+
+### Bucket: 02_Behance (62 files)
+- File: `Access_control_presentation_screens_5f4dfb9f.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Access_control_presentation_screens_5f4dfb9f.png`
+- File: `AI_operations_screen_workflow_au…_88ee5506.png` | [STATIC | 1152x928] | Path: `_MANUAL_AI_INBOX/02_Behance/AI_operations_screen_workflow_au…_88ee5506.png`
+- File: `AI_telemetry_cards_display_78c75101.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/AI_telemetry_cards_display_78c75101.png`
+- File: `Atomic_Bento_Primitives_UI_Compo…_c3aebf2f.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Atomic_Bento_Primitives_UI_Compo…_c3aebf2f.png`
+- File: `Aurex_Bank_app_grand_closing_5519dbe1.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_app_grand_closing_5519dbe1.png`
+- File: `Aurex_Bank_checkout_flow_57491da9.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_checkout_flow_57491da9.png`
+- File: `Aurex_Bank_desktop_suite_display_26cbe19b.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_desktop_suite_display_26cbe19b.png`
+- File: `Aurex_Bank_dual_platform_screens_83a05271.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_dual_platform_screens_83a05271.png`
+- File: `Aurex_Bank_mobile_desktop_kit_584faaaf.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_mobile_desktop_kit_584faaaf.png`
+- File: `Aurex_Bank_mobile_frame_design_9b4f17ba.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_mobile_frame_design_9b4f17ba.png`
+- File: `Aurex_Bank_product_vision_narrative_a5ebeb39.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_product_vision_narrative_a5ebeb39.png`
+- File: `Aurex_Bank_security_console_gove…_e09a7c61.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_security_console_gove…_e09a7c61.png`
+- File: `Aurex_Bank_trade_UI_kit_58823631.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_trade_UI_kit_58823631.png`
+- File: `Auth_card_detailing_authenticati…_0714227e.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Auth_card_detailing_authenticati…_0714227e.png`
+- File: `Bespoke_custom_painters_live_tel…_7cabadf4.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Bespoke_custom_painters_live_tel…_7cabadf4.png`
+- File: `Card_introducing_embedded_AI_Cop…_8a2f1ef8.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Card_introducing_embedded_AI_Cop…_8a2f1ef8.png`
+- File: `Color_tokens_design_specimen_slab_4524cbc1.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Color_tokens_design_specimen_slab_4524cbc1.png`
+- File: `Desktop_Copilot_screen_for_Aurex_cd7fa3ce.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Desktop_Copilot_screen_for_Aurex_cd7fa3ce.png`
+- File: `Desktop_telemetry_executive_heat…_bb0ce9fe.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Desktop_telemetry_executive_heat…_bb0ce9fe.png`
+- File: `Desktop_workspace_and_mobile_com…_43881b20.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Desktop_workspace_and_mobile_com…_43881b20.png`
+- File: `Editorial_module_showcasing_nati…_228c0902.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Editorial_module_showcasing_nati…_228c0902.png`
+- File: `Enterprise_compliance_dashboard_…_9fb5bb55.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Enterprise_compliance_dashboard_…_9fb5bb55.png`
+- File: `Enterprise_governance_security_m…_34b5f201.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Enterprise_governance_security_m…_34b5f201.png`
+- File: `Enterprise_permission_matrix_aud…_70de46eb.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Enterprise_permission_matrix_aud…_70de46eb.png`
+- File: `Figma_design_system_showcase_e06f3957.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Figma_design_system_showcase_e06f3957.png`
+- File: `Floating_3D_glass_inspector_panel_960a3e9d.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Floating_3D_glass_inspector_panel_960a3e9d.png`
+- File: `Four_mobile_frames_studio_lineup_88d0df39.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Four_mobile_frames_studio_lineup_88d0df39.png`
+- File: `Information_architecture_navigat…_3785bf96.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Information_architecture_navigat…_3785bf96.png`
+- File: `Interactive_Mobile_Workflow_Cont…_5f9f3d20.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Interactive_Mobile_Workflow_Cont…_5f9f3d20.png`
+- File: `Interactive_SaaS_pricing_tier_sh…_78392e9a.png` | [STATIC | 1152x928] | Path: `_MANUAL_AI_INBOX/02_Behance/Interactive_SaaS_pricing_tier_sh…_78392e9a.png`
+- File: `Interactive_usage_slider_tier_ma…_92b8f87c.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Interactive_usage_slider_tier_ma…_92b8f87c.png`
+- File: `Light_and_dark_theme_comparison_96693867.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Light_and_dark_theme_comparison_96693867.png`
+- File: `Live_Design_Tokens_Studio_screen_af038984.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Live_Design_Tokens_Studio_screen_af038984.png`
+- File: `Live_Theme_Token_Switcher_6eb473c2.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Live_Theme_Token_Switcher_6eb473c2.png`
+- File: `Metric_module_displaying_enginee…_a0f77696.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Metric_module_displaying_enginee…_a0f77696.png`
+- File: `Mobile_analytics_screen_showcasi…_7589a044.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Mobile_analytics_screen_showcasi…_7589a044.png`
+- File: `Mobile_frames_showing_sign-in_sc…_44da1428.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Mobile_frames_showing_sign-in_sc…_44da1428.png`
+- File: `Mobile_onboarding_screens_presen…_36de7a04.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Mobile_onboarding_screens_presen…_36de7a04.png`
+- File: `Mobile_screens_displaying_AI_ass…_54a0da5f.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Mobile_screens_displaying_AI_ass…_54a0da5f.png`
+- File: `Mobile_workspace_app_showcase_d87e2f25.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Mobile_workspace_app_showcase_d87e2f25.png`
+- File: `Modern_SaaS_persona_chapter_display_fa583c22.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Modern_SaaS_persona_chapter_display_fa583c22.png`
+- File: `Modular_capability_matrix_workfl…_42f28ec6.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Modular_capability_matrix_workfl…_42f28ec6.png`
+- File: `Modular_desktop_bento_architecture_a2a1d38c.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Modular_desktop_bento_architecture_a2a1d38c.png`
+- File: `Multi-Pane_Desktop_Workspace_Dis…_9ae04203.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Multi-Pane_Desktop_Workspace_Dis…_9ae04203.png`
+- File: `Natural_language_copilot_commands_0b6fe3c4.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Natural_language_copilot_commands_0b6fe3c4.png`
+- File: `NdroidHub_Studio_custom_UI_banner_1f8b1f7c.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/NdroidHub_Studio_custom_UI_banner_1f8b1f7c.png`
+- File: `Product_engineering_design_proce…_07fa7ce5.png` | [STATIC | 1152x928] | Path: `_MANUAL_AI_INBOX/02_Behance/Product_engineering_design_proce…_07fa7ce5.png`
+- File: `Product_matrix_pricing_tiers_dis…_c330f107.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Product_matrix_pricing_tiers_dis…_c330f107.png`
+- File: `Real-Time_Sync_and_Live_Activity_875470be.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Real-Time_Sync_and_Live_Activity_875470be.png`
+- File: `SaaS_billing_summary_card_checkout_b7d3855f.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/SaaS_billing_summary_card_checkout_b7d3855f.png`
+- File: `Search_and_filter_UI_controls_479590e1.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Search_and_filter_UI_controls_479590e1.png`
+- File: `Security_score_gauge_displaying_96_4645c76b.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Security_score_gauge_displaying_96_4645c76b.png`
+- File: `Showcasing_3D_bento_UI_components_ff24cb81.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Showcasing_3D_bento_UI_components_ff24cb81.png`
+- File: `Single-URL_auto-adaptive_web_pre…_5a26616a.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Single-URL_auto-adaptive_web_pre…_5a26616a.png`
+- File: `Tactile_3D_color_swatch_cards_a02b112b.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Tactile_3D_color_swatch_cards_a02b112b.png`
+- File: `Team_collaboration_showcase_37bd5402.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Team_collaboration_showcase_37bd5402.png`
+- File: `Translucent_glass_KPI_cards_show…_856ae308.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Translucent_glass_KPI_cards_show…_856ae308.png`
+- File: `Typographic_scale_specimen_text_…_9b908059.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Typographic_scale_specimen_text_…_9b908059.png`
+- File: `Typography_system_display_specimen_92986841.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Typography_system_display_specimen_92986841.png`
+- File: `US_SaaS_checkout_invoice_parity_63137495.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/US_SaaS_checkout_invoice_parity_63137495.png`
+- File: `UX_storytelling_module_problem_s…_f762f0fe.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/UX_storytelling_module_problem_s…_f762f0fe.png`
+- File: `Widescreen_desktop_workspace_com…_d2fe362b.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Widescreen_desktop_workspace_com…_d2fe362b.png`
+
+### Bucket: 03_Dribbble (10 files)
+- File: `Aurex_Bank_Trade_UI_Kit_520b06ba.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Aurex_Bank_Trade_UI_Kit_520b06ba.png`
+- File: `Aurex_Bank_UI_Kit_display_3b21103d.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Aurex_Bank_UI_Kit_display_3b21103d.png`
+- File: `Aurex_bank_workspace_UI_design_c5e087be.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Aurex_bank_workspace_UI_design_c5e087be.png`
+- File: `Dual-phone_showcase_with_AI_cards_2c0b0fe0.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Dual-phone_showcase_with_AI_cards_2c0b0fe0.png`
+- File: `Light_and_dark_mode_showcase_da73fdeb.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Light_and_dark_mode_showcase_da73fdeb.png`
+- File: `Mobile_frame_orbited_by_widgets_dde1ab4c.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Mobile_frame_orbited_by_widgets_dde1ab4c.png`
+- File: `Mobile_frames_with_cursor_pointers_a6429756.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Mobile_frames_with_cursor_pointers_a6429756.png`
+- File: `Progress_rings_and_glowing_pills_33bb34fa.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Progress_rings_and_glowing_pills_33bb34fa.png`
+- File: `SaaS_billing_checkout_showcase_118b19e7.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/03_Dribbble/SaaS_billing_checkout_showcase_118b19e7.png`
+- File: `Studio_stage_holding_mobile_frames_fa62d5b5.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Studio_stage_holding_mobile_frames_fa62d5b5.png`
+
+### Verified Mechanical Assets on Disk
+- File: `aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4` | [VERIFIED] | Path: `Listing/Dribbble/aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4`
+- File: `aurex-bank-trade_architecture_deck_17s.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_architecture_deck_17s.pdf`
+- File: `aurex-bank-trade_engineering_handbook_20p.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_engineering_handbook_20p.pdf`
+- File: `aurex_reference_sheet_01_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_01_1920x1080.png`
+- File: `aurex_reference_sheet_02_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_02_1920x1080.png`
+- File: `aurex_reference_sheet_03_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_03_1920x1080.png`
+

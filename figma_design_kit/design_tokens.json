@@ -1,0 +1,42 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "brand": "Aurex Bank & Trade",
+  "studio": "NdroidHub Studio",
+  "contact": "ndroidhub@tuta.io",
+  "defaultTheme": "dark",
+  "color": {
+    "brand": {
+      "primary": { "value": "#FF2A6D" },
+      "primaryLight": { "value": "#E11D5A" },
+      "coral": { "value": "#FF6B4A" },
+      "violet": { "value": "#6C4DFF" },
+      "cyan": { "value": "#00D2FF" },
+      "emerald": { "value": "#00E599" },
+      "crimson": { "value": "#FF4D6D" }
+    },
+    "dark": {
+      "canvas": { "value": "#07080D" },
+      "surface": { "value": "#11131C" },
+      "elevated": { "value": "#1A1D2B" },
+      "border": { "value": "rgba(255,255,255,0.08)" },
+      "text": { "value": "#F8FAFC" },
+      "muted": { "value": "#8B92A5" }
+    },
+    "light": {
+      "canvas": { "value": "#F6F7FB" },
+      "surface": { "value": "#FFFFFF" },
+      "elevated": { "value": "#EEF0F7" },
+      "border": { "value": "rgba(11,14,23,0.08)" },
+      "text": { "value": "#0B0E17" },
+      "muted": { "value": "#5A6275" }
+    }
+  },
+  "typography": {
+    "display": { "value": "Plus Jakarta Sans" },
+    "mono": { "value": "JetBrains Mono" }
+  },
+  "radius": {
+    "card": { "value": "22px" },
+    "pill": { "value": "9999px" }
+  }
+}

@@ -1,0 +1,156 @@
+================================================================================
+DEV.TO ARTICLE PUBLISHING SPEC — STANDALONE GUIDE (ZERO HASHNODE MIXING)
+================================================================================
+Product: Aurex Bank & Trade — Multi-Asset Banking, Crypto & Trading UI Kit (200 Screens: 100 Mobile + 100 Desktop)
+Author / Studio: NdroidHub Studio (ndroidhub@tuta.io)
+Package ID: com.ndroidhub.aurex-bank-trade
+Aesthetic & Palette: Institutional Slate & Gold Precision (#D4AF37, #10B981, #0A0D14, #FFFFFF)
+HelpFru Showcase: https://helpfru.com/ui-kits/aurex-bank-trade/
+HelpFru Free Resources: https://helpfru.com/free-resources/aurex-bank-trade/
+Live Demo: https://ndroidhub.github.io/aurex-bank-trade/
+GitHub (60 Free Screens): https://github.com/ndroidhub/aurex-bank-trade
+Gumroad Pro Bundle: https://ndroidhub.gumroad.com/l/aurex-bank-trade
+
+--------------------------------------------------------------------------------
+1. STRICT PLATFORM BOUNDARY (WHAT WORKS ON DEV.TO VS WHAT IS BANNED)
+--------------------------------------------------------------------------------
+- **USE ONLY NATIVE DEV.TO LIQUID TAGS:**
+  * `{% cta https://helpfru.com/ui-kits/aurex-bank-trade/ %} Explore Interactive Showcase on HelpFru ↗ {% endcta %}`
+  * `{% cta https://ndroidhub.github.io/aurex-bank-trade/ %} Launch 200-Screen Live Web Demo ↗ {% endcta %}`
+  * `{% cta https://github.com/ndroidhub/aurex-bank-trade %} Clone 60 Free Screens (30 Mobile + 30 Desktop) on GitHub ↗ {% endcta %}`
+  * `{% card %} ... {% endcard %}` (Core Architectural Principle & Engineering CI Verification Log)
+  * `{% features %}` + `{% feature title="..." icon="..." %}...{% endfeature %}` + `{% endfeatures %}`
+    - **STRICT `icon="..."` ALLOWLIST (NEVER use `layers`, `mobile`, `desktop`, `palette`, `shield`, `rocket`, etc.):** Use ONLY an emoji (e.g. `📱`, `🎯`, `🎨`, `🇺🇸`) OR one of Dev.to's exact 29 supported icon names: `analytics`, `badge`, `book`, `boost`, `calendar`, `checkmark`, `code`, `cog`, `comment`, `connect`, `discover`, `email`, `fire`, `heart`, `image`, `lightning`, `location`, `lock`, `organization`, `pencil`, `people`, `raised-hands`, `search`, `sparkle-heart`, `sparkles`, `team`, `verified`, `video-camera`, `wallet`.
+  * `{% offer link="https://ndroidhub.gumroad.com/l/aurex-bank-trade" button="Get Full 200-Screen Bundle ($24–$59)" %}Unlock all 200 Flutter 3.x + React/Tailwind screens (100 Mobile + 100 Desktop), 7-Page Figma Suite, and Commercial Agency License.{% endoffer %}`
+- **STRICTLY BANNED ON DEV.TO (BROKEN / HASHNODE / STALE ARTIFACTS):**
+  * ZERO `[cite: ...]` or `[cite_...]` citation markers anywhere in the article!
+  * ZERO `<p align="center"><a href="..." style="display:inline-block...">` inline HTML buttons!
+  * ZERO `align="center"` inside `![Alt](path)` (Dev.to uses standard `![Descriptive SEO Alt Text](_MANUAL_AI_INBOX/...)` ONLY).
+  * ZERO `<mark>...</mark>` highlights (use `<u>...</u>` or `**bold**` on Dev.to).
+  * ZERO `img.shields.io` badge pills as replacement for `{% cta %}` cards.
+  * ZERO leftover Aurex Bank & Trade / `com.ndroidhub.aurex-bank-trade` / `#D4AF37` / `_MANUAL_AI_INBOX/07_Memes/Developer_fighting_boilerplate_v…_504eb41c.png` references (unless this project IS Digital Banking, Wealth & Multi-Asset Trading Vault).
+
+--------------------------------------------------------------------------------
+2. PROVEN 6-SECTION DEV.TO BENCHMARK STRUCTURE (2,500–3,000 WORDS)
+--------------------------------------------------------------------------------
+- **Top Metadata Block (Output ABOVE the 4-backtick outer fence):**
+  * Title, Description (<=150 chars), 4 Tags (`flutter`, `react`, `tailwindcss`, `ui`), Cover Image (`_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Developer_blog_cover_engineering…_fc470e5b.png`).
+  * **Canonical URL Rule (NEVER `github.io`):**
+    - If syndicating/republishing from HelpFru -> set `Canonical URL` = `https://helpfru.com/ui-kits/aurex-bank-trade/` (or exact `https://helpfru.com/blog/.../`).
+    - If 100% original unique Dev.to engineering case study -> leave `Canonical URL` **blank (Non-Canonical / Self-Canonical)** so Google indexes both Dev.to & HelpFru, AND link both `https://helpfru.com/ui-kits/aurex-bank-trade/` and `https://helpfru.com/free-resources/aurex-bank-trade/` inside the article.
+- **Opening (Before TOC):**
+  1. 2–3 natural senior-engineer storytelling paragraphs introducing `Aurex Bank & Trade — Multi-Asset Banking, Crypto & Trading UI Kit` (`100` Mobile `390×844` + `100` Widescreen Desktop `1440×900` = `200` screens).
+  2. Live Demo / Hero GIF (`![...](_MANUAL_AI_INBOX/10_All_Animated_GIFs/aurex_bank_trade_live_demo.gif)`).
+  3. `{% card %}` Core Architectural Principle at NdroidHub Studio.
+  4. `{% cta https://helpfru.com/ui-kits/aurex-bank-trade/ %}` + `{% cta https://ndroidhub.github.io/aurex-bank-trade/ %}`.
+- **`## Table of Contents` + `---`:**
+  * `- [1. Why Most Digital Banking, Wealth & Multi-Asset Trading UIs Fail](#why-fail)`
+  * `- [2. The Institutional Slate & Gold Precision Architecture](#bento-arch)`
+  * `- [3. CustomPainter Telemetry (OrderbookDepthChartPainter)](#custom-painter)`
+  * `- [4. Dual-Platform Shells & 1440×900 Workspaces (AssetAllocationBentoCard)](#dual-shells)`
+  * `- [5. Full 200-Screen Breakdown (60 Free + Pro)](#screen-breakdown)`
+  * `- [6. Engineering & CI Verification Log](#verification-log)`
+- **Body Sections (`### 1..6 <a name="slug"></a>`):**
+  * Section 1: 3 engineering bottlenecks + 1 verified `_MANUAL_AI_INBOX/07_Memes/` meme + 4-item `{% features %}` block (emoji or 29-icon allowlist ONLY).
+  * Section 2: Aesthetic tokens Markdown table (`#D4AF37`, `#10B981`, `#0A0D14`, `#FFFFFF`) with blank lines before/after + `json` `design_tokens.json` code block + Light/Dark GIF & diagram.
+  * Section 3: `OrderbookDepthChartPainter` `dart` code block + showcase visual.
+  * Section 4: Zero-overflow mobile shell (`dart`) + `AssetAllocationBentoCard` `tsx` code block (valid JSX boolean props, never `inverted="{flag}"`) + `>` Flutter Web Release Tip blockquote + responsive mockup.
+  * Section 5: Free `60` screens (`https://helpfru.com/free-resources/aurex-bank-trade/`) + Batch 1/2/3 Markdown table + `{% cta https://github.com/ndroidhub/aurex-bank-trade %}` + `{% offer %}` Gumroad bundle.
+  * Section 6 (`<a name="verification-log"></a>`): Final `{% card %}` Engineering & CI Verification Log (`v1.0.0`, `NdroidHub Studio`, `ndroidhub@tuta.io`, `com.ndroidhub.aurex-bank-trade`, `flutter analyze`, `0 RenderFlex overflows`, `npm run build`, `7-Page Figma Suite`).
+- **Chat Output Box:** Output (1) Top Metadata Block above the box, (2) ONE unbroken 4-backtick outer fence (````markdown ... ````) containing `2,500–3,000` words with standalone inner ``` fences and blank lines before/after tables, and (3) Upload File & SEO Alt-Text Checklist Table below the box.
+================================================================================
+
+================================================================================
+[SMART AUTO-PLACEMENT: VERIFIED DISK MEDIA & GIF PATHS
+AUTO-SYNCED FROM _MANUAL_AI_INBOX/inbox_inventory.json (253 Total Assets)
+RULE: Always use EXACT filename + relative path below (NEVER vague descriptions).
+================================================================================
+
+### Bucket: 01_Common_Storefront_And_Blogs (22 files)
+- File: `01_gumroad_hero_cover_1280x720.png` | [STATIC | 1280x720] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png`
+- File: `02_ui8_figma_creative_market_1600x1200.png` | [STATIC | 1600x1200] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png`
+- File: `03_themeforest_codester_preview_590x300.png` | [STATIC | 590x300] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png`
+- File: `04_themeforest_codester_thumb_80x80.png` | [STATIC | 80x80] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/04_themeforest_codester_thumb_80x80.png`
+- File: `05_linkedin_twitter_wide_cover_1584x396.png` | [STATIC | 1584x396] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/05_linkedin_twitter_wide_cover_1584x396.png`
+- File: `06_article_social_square_1080x1080.png` | [STATIC | 1080x1080] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/06_article_social_square_1080x1080.png`
+- File: `07_logo_brand_presentation_1600x1200.png` | [STATIC | 1600x1200] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/07_logo_brand_presentation_1600x1200.png`
+- File: `08_gumroad_square_thumb_600x600.png` | [STATIC | 600x600] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/08_gumroad_square_thumb_600x600.png`
+- File: `3D_responsive_dashboard_showcase_1de7ac28.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/3D_responsive_dashboard_showcase_1de7ac28.png`
+- File: `Aurex_Bank_and_Trade_UI_3a3ce53d.png` | [STATIC | 3061x1312] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_3a3ce53d.png`
+- File: `Aurex_Bank_and_Trade_UI_66cd82ad.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_66cd82ad.png`
+- File: `Aurex_Bank_and_Trade_UI_c22f8e25.png` | [STATIC | 4096x1024] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_c22f8e25.png`
+- File: `Aurex_Bank_brand_identity_board_fc888ef8.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_brand_identity_board_fc888ef8.png`
+- File: `Aurex_Bank_design_system_present…_087e1562.png` | [STATIC | 2336x1752] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_design_system_present…_087e1562.png`
+- File: `Aurex_Bank_Trade_logo_emblem_ab1d2a41.png` | [STATIC | 2048x2048] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_Trade_logo_emblem_ab1d2a41.png`
+- File: `Aurex_Bank_Trade_UI_Kit_73bc55c3.png` | [STATIC | 2048x2048] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_Trade_UI_Kit_73bc55c3.png`
+- File: `Aurex_Bank_UI_Kit_Showcase_3c681a59.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_UI_Kit_Showcase_3c681a59.png`
+- File: `Developer_blog_cover_engineering…_fc470e5b.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Developer_blog_cover_engineering…_fc470e5b.png`
+- File: `Mobile_mockups_product_render_f121915f.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Mobile_mockups_product_render_f121915f.png`
+- File: `hashnode_cover_1600x840.png` | [STATIC | 1600x840] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/hashnode_cover_1600x840.png`
+- File: `seo_03_three_phone_hero_showcase_1200x675.png` | [STATIC | 1200x675] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_03_three_phone_hero_showcase_1200x675.png`
+- File: `seo_06_desktop_mobile_responsive_mockup_1200x675.png` | [STATIC | 1200x675] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_06_desktop_mobile_responsive_mockup_1200x675.png`
+
+### Bucket: 06_Diagrams_And_Charts (6 files)
+- File: `Aurex_Bank_feature_matrix_compar…_9eac8841.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Aurex_Bank_feature_matrix_compar…_9eac8841.png`
+- File: `Aurex_Bank_token-to-code_archite…_1ecae27b.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Aurex_Bank_token-to-code_archite…_1ecae27b.png`
+- File: `Design_token_anatomy_presentation_88bccdaa.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Design_token_anatomy_presentation_88bccdaa.png`
+- File: `Engineering_hours_saved_metrics_…_aa2a7937.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Engineering_hours_saved_metrics_…_aa2a7937.png`
+- File: `Mobile_and_Desktop_Parity_Benchmark_ba117ff6.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Mobile_and_Desktop_Parity_Benchmark_ba117ff6.png`
+- File: `Pipeline_nodes_with_luminous_trails_a0f288da.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Pipeline_nodes_with_luminous_trails_a0f288da.png`
+
+### Bucket: 07_Memes (4 files)
+- File: `Developer_fighting_boilerplate_v…_504eb41c.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/07_Memes/Developer_fighting_boilerplate_v…_504eb41c.png`
+- File: `Developer_reacting_to_scope_creep_a6d2b3f8.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/07_Memes/Developer_reacting_to_scope_creep_a6d2b3f8.png`
+- File: `Engineer_untangling_UI_kit_layouts_02dfea1d.png` | [STATIC | 1152x928] | Path: `_MANUAL_AI_INBOX/07_Memes/Engineer_untangling_UI_kit_layouts_02dfea1d.png`
+- File: `Programmer_holding_phone_with_th…_903803c4.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/07_Memes/Programmer_holding_phone_with_th…_903803c4.png`
+
+### Bucket: 10_All_Animated_GIFs (40 files)
+- File: `01_behance_cover_808x632.gif` | [GIF | 720x564] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/01_behance_cover_808x632.gif`
+- File: `aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4` | [MP4 | MP4] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4`
+- File: `aurex_bank_trade_live_demo.gif` | [GIF | 720x406] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/aurex_bank_trade_live_demo.gif`
+- File: `devto_cover_1000x420.gif` | [GIF | 720x302] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/devto_cover_1000x420.gif`
+- File: `dribbble_aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4` | [MP4 | MP4] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/dribbble_aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4`
+- File: `dribbble_aurex_bank_trade_live_demo.gif` | [GIF | 720x406] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/dribbble_aurex_bank_trade_live_demo.gif`
+- File: `dribbble_gif_01_hero_overview_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/dribbble_gif_01_hero_overview_1200x675.gif`
+- File: `dribbble_gif_02_light_vs_dark_mode_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/dribbble_gif_02_light_vs_dark_mode_1200x675.gif`
+- File: `dribbble_gif_03_step_by_step_process_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/dribbble_gif_03_step_by_step_process_1200x675.gif`
+- File: `dribbble_gif_04_rapid_flicker_all_screens_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/dribbble_gif_04_rapid_flicker_all_screens_1200x675.gif`
+- File: `dribbble_gif_05_exploded_components_showcase_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/dribbble_gif_05_exploded_components_showcase_1200x675.gif`
+- File: `dribbble_gif_06_desktop_mobile_multistack_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/dribbble_gif_06_desktop_mobile_multistack_1200x675.gif`
+- File: `dribbble_gif_07_component_telemetry_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/dribbble_gif_07_component_telemetry_1200x675.gif`
+- File: `dribbble_gif_08_component_ai_copilot_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/dribbble_gif_08_component_ai_copilot_1200x675.gif`
+- File: `dribbble_gif_09_component_saas_checkout_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/dribbble_gif_09_component_saas_checkout_1200x675.gif`
+- File: `gif_01_hero_overview_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/gif_01_hero_overview_1200x675.gif`
+- File: `gif_02_light_vs_dark_mode_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/gif_02_light_vs_dark_mode_1200x675.gif`
+- File: `gif_03_step_by_step_process_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/gif_03_step_by_step_process_1200x675.gif`
+- File: `gif_04_rapid_flicker_all_screens_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/gif_04_rapid_flicker_all_screens_1200x675.gif`
+- File: `gif_05_exploded_components_showcase_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/gif_05_exploded_components_showcase_1200x675.gif`
+- File: `gif_06_desktop_mobile_multistack_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/gif_06_desktop_mobile_multistack_1200x675.gif`
+- File: `gif_07_component_telemetry_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/gif_07_component_telemetry_1200x675.gif`
+- File: `gif_08_component_ai_copilot_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/gif_08_component_ai_copilot_1200x675.gif`
+- File: `gif_09_component_saas_checkout_1200x675.gif` | [GIF | 720x404] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/gif_09_component_saas_checkout_1200x675.gif`
+- File: `gif_10_behance_grid_telemetry_960x1200.gif` | [GIF | 560x700] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/gif_10_behance_grid_telemetry_960x1200.gif`
+- File: `gif_11_behance_grid_ai_960x1200.gif` | [GIF | 560x700] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/gif_11_behance_grid_ai_960x1200.gif`
+- File: `hashnode_cover_1600x840.gif` | [GIF | 720x378] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/hashnode_cover_1600x840.gif`
+- File: `li_viral_09_bar_chart_race_1080x1350.gif` | [GIF | 880x1100] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/li_viral_09_bar_chart_race_1080x1350.gif`
+- File: `li_viral_10_highlighter_sweep_1080x1080.gif` | [GIF | 880x880] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/li_viral_10_highlighter_sweep_1080x1080.gif`
+- File: `li_viral_11_comic_friday_1080x1080.gif` | [GIF | 880x880] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/li_viral_11_comic_friday_1080x1080.gif`
+- File: `li_viral_12_iceberg_dive_1080x1350.gif` | [GIF | 880x1100] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/li_viral_12_iceberg_dive_1080x1350.gif`
+- File: `medium_cover_1400x788.gif` | [GIF | 720x406] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/medium_cover_1400x788.gif`
+- File: `meme_05_friday_deploy_reaction_720x720.gif` | [GIF | 720x720] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/meme_05_friday_deploy_reaction_720x720.gif`
+- File: `meme_06_dark_mode_toggle_wow_720x720.gif` | [GIF | 720x720] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/meme_06_dark_mode_toggle_wow_720x720.gif`
+- File: `meme_07_figma_to_code_highfive_720x720.gif` | [GIF | 720x720] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/meme_07_figma_to_code_highfive_720x720.gif`
+- File: `meme_08_coffee_shipped_early_720x720.gif` | [GIF | 720x720] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/meme_08_coffee_shipped_early_720x720.gif`
+- File: `pin_15_meme_bar_chart_race_1000x1500.gif` | [GIF | 880x1320] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/pin_15_meme_bar_chart_race_1000x1500.gif`
+- File: `pin_16_meme_comic_deploy_1000x1500.gif` | [GIF | 880x1320] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/pin_16_meme_comic_deploy_1000x1500.gif`
+- File: `pin_17_meme_highlighter_reveal_1000x1500.gif` | [GIF | 880x1320] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/pin_17_meme_highlighter_reveal_1000x1500.gif`
+- File: `pin_18_meme_comic_celebration_1000x1500.gif` | [GIF | 720x1080] | Path: `_MANUAL_AI_INBOX/10_All_Animated_GIFs/pin_18_meme_comic_celebration_1000x1500.gif`
+
+### Verified Mechanical Assets on Disk
+- File: `aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4` | [VERIFIED] | Path: `Listing/Dribbble/aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4`
+- File: `aurex-bank-trade_architecture_deck_17s.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_architecture_deck_17s.pdf`
+- File: `aurex-bank-trade_engineering_handbook_20p.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_engineering_handbook_20p.pdf`
+- File: `aurex_reference_sheet_01_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_01_1920x1080.png`
+- File: `aurex_reference_sheet_02_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_02_1920x1080.png`
+- File: `aurex_reference_sheet_03_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_03_1920x1080.png`
+

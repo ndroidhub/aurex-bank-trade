@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --aurex-canvas: #f6f7fb;
+  --aurex-surface: #ffffff;
+  --aurex-elevated: #eef0f7;
+  --aurex-primary: #e11d5a;
+  --aurex-text: #0b0e17;
+  --aurex-muted: #5a6275;
+}
+
+.dark {
+  --aurex-canvas: #07080d;
+  --aurex-surface: #11131c;
+  --aurex-elevated: #1a1d2b;
+  --aurex-primary: #ff2a6d;
+  --aurex-text: #f8fafc;
+  --aurex-muted: #8b92a5;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

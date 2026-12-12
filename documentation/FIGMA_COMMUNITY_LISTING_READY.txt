@@ -1,0 +1,144 @@
+================================================================================
+FIGMA COMMUNITY — GUIDED PUBLISHING PACK (Aurex)
+================================================================================
+Author: NdroidHub Studio (ndroidhub@tuta.io)
+Live Web Demo: https://ndroidhub.github.io/aurex-bank-trade/
+Full Bundle (Gumroad): https://ndroidhub.gumroad.com/l/aurex-bank-trade-ai-aurex-bank-trade-ui-kit
+GitHub Free Repo: https://github.com/ndroidhub/aurex-bank-trade
+
+================================================================================
+STEP 1: WORKSPACE FILE SETUP & 7-PAGE DRAG-AND-DROP MAPPING
+================================================================================
+- Workspace File Header Name:
+  Aurex Bank & Trade — 300-Screen AI Aurex Bank & Trade & SaaS Vault UI Kit (60 Free Screens Edition)
+
+- Create these exact 7 Pages in your Figma file and drag-and-drop each matching SVG from `figma_design_kit/figma_community_7page_suite/`:
+  1. `01 / Cover` -> `01_Page_Cover_1920x1080.svg`
+  2. `02 / Foundations` -> `02_Page_Foundations_Tokens.svg`
+  3. `03 / Components` -> `03_Page_Components_Isolated.svg`
+  4. `04 / Mobile UI Kit (30 Free + Pro)` -> `04_Page_Mobile_UI_Kit_30Free_And_Locked.svg`
+  5. `05 / Desktop & React/Tailwind UI Kit (30 Free 1440×900 + Pro)` -> `05_Page_Desktop_React_UI_Kit_30Free_And_Locked.svg`
+  6. `06 / Icons (24×24)` -> `06_Page_Icons_Library_Grid.svg` (24×24 authentic vector icons)
+  7. `07 / Changelog` -> `07_Page_Changelog_v1.0.0.svg`
+
+- Import Tokens (Optional): Load `figma_design_kit/design_tokens.json` via Tokens Studio to generate Light & Dark Figma Variables.
+
+================================================================================
+STEP 2: FIGMA COMMUNITY PUBLISH DETAILS
+================================================================================
+- Publish Title:
+  Aurex Bank & Trade — 300-Screen Aurex Bank & Trade & Encrypted Vault UI Kit (60 Free + 240 Pro)
+
+- Cover Image Setup:
+  Use `01_Page_Cover_1920x1080.svg` (frame 1920×1080) or upload `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png` as custom cover thumbnail.
+
+- Category (Best Single Selection):
+  UI kits
+
+- 5 Recommended Tags:
+  cloud storage, bento ui, neo brutalist, dark mode, design system
+
+- Rich-Text SEO Description (Copy & Paste directly below — NOT inside a code block):
+
+👉 **Get a Live Preview of our UI Kit:** https://ndroidhub.github.io/aurex-bank-trade/
+
+~~420+ engineering hours and $12,000+ in custom UI/UX design~~ — launch your cloud storage, zero-knowledge file vault, or AI document workspace today with **Aurex Bank & Trade** by **NdroidHub Studio**.
+
+> "Designed in a High-Contrast Neo-Brutalist Swiss Tactile Bento aesthetic (#FF2A6D Crimson Pulse, #00D2FF Warm Butter, #07080D Obsidian, #D9D9D9 Mist Stone, #FFFFFF Pure White) with full Light & Dark mode Figma Variables."
+
+### What's Free in This Community Edition (20% Core Subset = 60 Screens)
+* **30 Curated Mobile Screens (390×844):** Splash, Onboarding, Voice Waveform Auth, PIN Pad, Light & Dark Storage Home (47% Slashed Ring), Bento Folders (`63%`), AI Search, Media Players, AI Document Scanner, Deep Analytics, AI Smart Cleaner (`18.4 GB`), Private Safe, RBAC Matrix, VaultAI Copilot, US Checkout, and Design System Specimen.
+* **30 Widescreen Desktop & React/Tailwind Screens (1440×900):** Command Center (`D001`), Enterprise SSO Split Login (`D002`), Dual-Pane Encrypted Explorer (`D008`), 4K Video Studio (`D025`), AI OCR Redaction Desk (`D031`), and Cloud Connectors Matrix (`D038`).
+* **Authentic 24×24 Vector Icons & Atomic Components:** BentoCard, ArrowBadge (`↗`), TactilePillButton, SlashedRadialRing, Quota Slider, and Desktop Sortable Ledger Tables.
+
+### Upgrade to Unlock All 200 Screens + Flutter 3.x + React/Tailwind Code
+* **All 300 Production Screens** (`001–150` Mobile + `D001–D150` Widescreen `1440×900` Desktop).
+* **Complete Null-Safe Flutter 3.x Source Code** (`com.ndroidhub.aurex-bank-trade`, zero `RenderFlex` overflows).
+* **Complete React 18 + TypeScript + Tailwind CSS Kit** (`/preview/001`–`/preview/150` & `/preview/D001`–`/preview/D150`).
+* **Full 300 Layered SVG Artboards (100 Mobile + 100 Desktop) + Tokens Studio JSON** for Light & Dark modes.
+* **Commercial Agency License** for unlimited personal and client projects.
+
+```json
+{
+  "electric-lemon": "#FF2A6D",
+  "warm-butter": "#00D2FF",
+  "obsidian": "#07080D",
+  "mist-stone": "#D9D9D9",
+  "pure-white": "#FFFFFF"
+}
+```
+
+### 7-Page File Architecture
+1. **01 / Cover** — Dual-Platform Light-vs-Dark Hero (`1920×1080`)
+2. **02 / Foundations** — Color Swatches, `Plus Jakarta Sans` & `Inter` Scale, Radii (`26px` / `9999px`)
+3. **03 / Components** — Isolated Atomic Bento Cards, Slashed Rings, Sliders & Navbars
+4. **04 / Mobile UI Kit** — 30 Free Mobile Screens (`390×844`) + Pro Showcase
+5. **05 / Desktop & React/Tailwind UI Kit** — 30 Free Widescreen `1440×900` Screens + Pro Showcase
+6. **06 / Icons (24×24)** — Authentic Vector Paths
+7. **07 / Changelog** — `v2.0.0` Dual-Platform Release Notes & Support
+
+- **Buy Full 300-Screen Bundle (Flutter + React + Figma):** https://ndroidhub.gumroad.com/l/aurex-bank-trade-ai-aurex-bank-trade-ui-kit
+- **Clone 60 Free Screens (30 Mobile + 30 Desktop) on GitHub:** https://github.com/ndroidhub/aurex-bank-trade
+
+`Crafted by NdroidHub Studio • Support & Custom Inquiries: ndroidhub@tuta.io`
+================================================================================
+
+================================================================================
+HELPFRU.COM EDITORIAL & FREE STARTER BRIDGE (PASSIVE SEO JUICE FUNNEL)
+================================================================================
+- Live Interactive Preview, Code Snippets & Setup Guide:
+  https://helpfru.com/ui-kits/aurex-bank-trade/
+- Free Starter Kit & Snippet Vault:
+  https://helpfru.com/free-resources/aurex-bank-trade/
+- Final Starter ZIP Download -> Gumroad Pro Checkout:
+  https://helpfru.com/free-resources/aurex-bank-trade/download/ -> https://ndroidhub.gumroad.com/l/aurex-bank-trade
+- GitHub Source Repo:
+  https://github.com/ndroidhub/aurex-bank-trade (Support: ndroidhub@tuta.io)
+================================================================================
+
+================================================================================
+[SMART AUTO-PLACEMENT: VERIFIED DISK MEDIA & GIF PATHS
+AUTO-SYNCED FROM _MANUAL_AI_INBOX/inbox_inventory.json (253 Total Assets)
+RULE: Always use EXACT filename + relative path below (NEVER vague descriptions).
+================================================================================
+
+### Bucket: 01_Common_Storefront_And_Blogs (22 files)
+- File: `01_gumroad_hero_cover_1280x720.png` | [STATIC | 1280x720] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png`
+- File: `02_ui8_figma_creative_market_1600x1200.png` | [STATIC | 1600x1200] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png`
+- File: `03_themeforest_codester_preview_590x300.png` | [STATIC | 590x300] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png`
+- File: `04_themeforest_codester_thumb_80x80.png` | [STATIC | 80x80] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/04_themeforest_codester_thumb_80x80.png`
+- File: `05_linkedin_twitter_wide_cover_1584x396.png` | [STATIC | 1584x396] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/05_linkedin_twitter_wide_cover_1584x396.png`
+- File: `06_article_social_square_1080x1080.png` | [STATIC | 1080x1080] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/06_article_social_square_1080x1080.png`
+- File: `07_logo_brand_presentation_1600x1200.png` | [STATIC | 1600x1200] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/07_logo_brand_presentation_1600x1200.png`
+- File: `08_gumroad_square_thumb_600x600.png` | [STATIC | 600x600] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/08_gumroad_square_thumb_600x600.png`
+- File: `3D_responsive_dashboard_showcase_1de7ac28.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/3D_responsive_dashboard_showcase_1de7ac28.png`
+- File: `Aurex_Bank_and_Trade_UI_3a3ce53d.png` | [STATIC | 3061x1312] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_3a3ce53d.png`
+- File: `Aurex_Bank_and_Trade_UI_66cd82ad.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_66cd82ad.png`
+- File: `Aurex_Bank_and_Trade_UI_c22f8e25.png` | [STATIC | 4096x1024] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_c22f8e25.png`
+- File: `Aurex_Bank_brand_identity_board_fc888ef8.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_brand_identity_board_fc888ef8.png`
+- File: `Aurex_Bank_design_system_present…_087e1562.png` | [STATIC | 2336x1752] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_design_system_present…_087e1562.png`
+- File: `Aurex_Bank_Trade_logo_emblem_ab1d2a41.png` | [STATIC | 2048x2048] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_Trade_logo_emblem_ab1d2a41.png`
+- File: `Aurex_Bank_Trade_UI_Kit_73bc55c3.png` | [STATIC | 2048x2048] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_Trade_UI_Kit_73bc55c3.png`
+- File: `Aurex_Bank_UI_Kit_Showcase_3c681a59.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_UI_Kit_Showcase_3c681a59.png`
+- File: `Developer_blog_cover_engineering…_fc470e5b.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Developer_blog_cover_engineering…_fc470e5b.png`
+- File: `Mobile_mockups_product_render_f121915f.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Mobile_mockups_product_render_f121915f.png`
+- File: `hashnode_cover_1600x840.png` | [STATIC | 1600x840] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/hashnode_cover_1600x840.png`
+- File: `seo_03_three_phone_hero_showcase_1200x675.png` | [STATIC | 1200x675] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_03_three_phone_hero_showcase_1200x675.png`
+- File: `seo_06_desktop_mobile_responsive_mockup_1200x675.png` | [STATIC | 1200x675] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_06_desktop_mobile_responsive_mockup_1200x675.png`
+
+### Bucket: 06_Diagrams_And_Charts (6 files)
+- File: `Aurex_Bank_feature_matrix_compar…_9eac8841.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Aurex_Bank_feature_matrix_compar…_9eac8841.png`
+- File: `Aurex_Bank_token-to-code_archite…_1ecae27b.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Aurex_Bank_token-to-code_archite…_1ecae27b.png`
+- File: `Design_token_anatomy_presentation_88bccdaa.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Design_token_anatomy_presentation_88bccdaa.png`
+- File: `Engineering_hours_saved_metrics_…_aa2a7937.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Engineering_hours_saved_metrics_…_aa2a7937.png`
+- File: `Mobile_and_Desktop_Parity_Benchmark_ba117ff6.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Mobile_and_Desktop_Parity_Benchmark_ba117ff6.png`
+- File: `Pipeline_nodes_with_luminous_trails_a0f288da.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Pipeline_nodes_with_luminous_trails_a0f288da.png`
+
+### Verified Mechanical Assets on Disk
+- File: `aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4` | [VERIFIED] | Path: `Listing/Dribbble/aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4`
+- File: `aurex-bank-trade_architecture_deck_17s.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_architecture_deck_17s.pdf`
+- File: `aurex-bank-trade_engineering_handbook_20p.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_engineering_handbook_20p.pdf`
+- File: `aurex_reference_sheet_01_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_01_1920x1080.png`
+- File: `aurex_reference_sheet_02_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_02_1920x1080.png`
+- File: `aurex_reference_sheet_03_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_03_1920x1080.png`
+

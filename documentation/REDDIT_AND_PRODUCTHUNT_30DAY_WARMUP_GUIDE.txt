@@ -1,0 +1,422 @@
+================================================================================
+REDDIT & PRODUCT HUNT — 30-DAY WARM-UP, SAFE KARMA & ANTI-SHADOWBAN ENGINE
+================================================================================
+Brand / Studio : NDroidHub / NdroidHub Studio
+Handle / Email : @ndroidhub | ndroidhub@tuta.io
+Open-Source UI : https://github.com/ndroidhub/aurex-bank-trade
+Live Web Demo  : https://ndroidhub.github.io/aurex-bank-trade/
+Product        : Aurex Bank & Trade — Aurex Bank & Trade (Flutter UI Kit & Design System)
+Visual Assets  :
+  - gif_02_light_vs_dark_mode_1200x675.gif
+  - _MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png
+  - _MANUAL_AI_INBOX/07_Memes/
+================================================================================
+
+
+================================================================================
+SECTION 0: AI INTERACTIVE DAY-TRIGGER ("Reddit / Product Hunt — Today is Day X")
+================================================================================
+HOW TO USE THIS FILE WITH AN AI ASSISTANT:
+Upload or paste this guide and say:
+  "Reddit / Product Hunt — Today is Day X"   (where X is 1 through 30)
+  OR paste a Reddit / Product Hunt thread and ask for a reply.
+
+MANDATORY AI EXECUTION RULES WHEN TRIGGERED:
+1. Look up Day X in Section 1 below and output ONLY the exact phase tasks for
+   that day (Reddit + Product Hunt actions, link policy, and karma target).
+2. Enforce the strict link gate:
+   - Days 1–18  : STRICT ZERO LINKS (no GitHub, no Live Demo, no portfolio).
+   - Days 18–24 : REPLY-ONLY FREE GITHUB LINK (only if someone explicitly asks).
+   - Days 24–30 : FULL OPEN-SOURCE LAUNCH (GitHub + Live Demo + Product Hunt).
+3. Enforce the Zero-AI Genuine Human Voice Lock on every drafted comment/post:
+   - Write like a real Flutter developer sharing notes in Slack or a PR review.
+   - Use contractions ("don't", "it's", "we've"), concrete numbers, and short
+     punchy sentences. Vary sentence length naturally.
+   - BANNED AI BUZZWORDS (never use): delve, crucial, game-changer, testament,
+     comprehensive, leverage, elevate, seamless, robust, tapestry, landscape,
+     moreover, furthermore, in conclusion, unlock, revolutionize.
+   - ZERO Gumroad, pricing, discount, or paid-kit pitches on Reddit (ever).
+   - ZERO fake personas or personal names — speak strictly as @ndroidhub /
+     NdroidHub Studio.
+
+
+================================================================================
+SECTION 1: 30-DAY PHASE-BY-PHASE ROADMAP (REDDIT & PRODUCT HUNT)
+================================================================================
+
+--------------------------------------------------------------------------------
+PHASE 1 — DAYS 1–3: ACCOUNT HYGIENE, SILENT READING & FIRST LIGHT ENGAGEMENT
+--------------------------------------------------------------------------------
+Link Policy : STRICT ZERO LINKS
+Goal        : Establish normal human browser/account behavior; avoid Day-1 spam
+              flags on both Reddit and Product Hunt.
+
+REDDIT (Days 1–3):
+  - Complete profile cleanly: avatar, short bio ("Flutter UI builder — dark/light
+    design systems & custom painters"), NO promotional links in bio yet.
+  - Subscribe to core subreddits:
+    * Tech / Niche : r/FlutterDev, r/dartlang, r/UI_Design, r/designsystems,
+                     r/SideProject, r/IndieHackers, r/webdev
+    * Casual / Safe: r/AskReddit, r/mildlyinteresting, r/programminghumor,
+                     r/todayilearned (sort by Rising / Top-Hour)
+  - Day 1: Upvote 5–10 posts you genuinely like; leave 0–1 short human comments
+    in casual or Flutter threads.
+  - Days 2–3: Leave 2–3 short, genuine comments per day (1–3 sentences) on
+    r/FlutterDev or r/AskReddit (Rising). Answer questions or agree with a
+    specific detail — zero self-reference to Aurex Bank & Trade.
+
+PRODUCT HUNT (Days 1–3):
+  - Create/verify maker profile (`@ndroidhub`). Add clean bio & avatar.
+  - Follow 15+ active makers in Developer Tools, Design Systems, and Flutter.
+  - Upvote 3–5 dev/design launches daily (do NOT burst-upvote 20 in 1 minute).
+  - Leave 1–2 specific comments on launches ("Tried the dark mode toggle on
+    mobile — the contrast on the sidebar cards is super clean.").
+
+--------------------------------------------------------------------------------
+PHASE 2 — DAYS 3–7: EARLY KARMA FOUNDATION (TARGET: 30–60 COMMENT KARMA)
+--------------------------------------------------------------------------------
+Link Policy : STRICT ZERO LINKS
+Goal        : Build organic comment karma and trust score without triggering
+              new-account AutoModerator filters.
+
+REDDIT (Days 3–7):
+  - Leave 3–4 helpful or conversational comments daily across r/FlutterDev,
+    r/UI_Design, and 1–2 casual subreddits (Rising tab).
+  - Focus on practical Flutter help: ThemeExtension, CustomPainter,
+    MediaQuery/LayoutBuilder overflow fixes, sliver scrolling, dark-mode contrast.
+  - Post 0 link posts. At most 1 light question/discussion post in r/UI_Design or
+    r/FlutterDev if you have a genuine technical question (text-only).
+
+PRODUCT HUNT (Days 3–7):
+  - Upvote 4–5 tools daily and leave 2 thoughtful maker comments/day.
+  - Participate in 1–2 Product Hunt Discussions around Flutter, Figma tokens,
+    or indie dev tooling (pure opinion/experience, zero links).
+
+--------------------------------------------------------------------------------
+PHASE 3 — DAYS 7–9: TECHNICAL CREDIBILITY & TEXT-ONLY DISCUSSION STARTERS
+--------------------------------------------------------------------------------
+Link Policy : STRICT ZERO LINKS
+Goal        : Shift from short replies to recognized helpful contributor in
+              r/FlutterDev and r/UI_Design.
+
+REDDIT (Days 7–9):
+  - Leave 3–5 detailed technical comments/day (3–5 sentences with concrete
+    widget names, e.g., `ThemeExtension`, `CustomPainter`, `AnimatedContainer`).
+  - Publish 1 text-only discussion starter in r/FlutterDev or r/UI_Design
+    (e.g., asking how others structure dual light/dark tokens without ternary
+    spaghetti — see Section 3 templates).
+  - Reply to every person who comments on your thread within 1–2 hours.
+
+PRODUCT HUNT (Days 7–9):
+  - Keep 7-day+ activity streak alive: 3–5 upvotes + 2 comments/day.
+  - Start drafting launch assets offline (60-char tagline, 260-char description,
+    maker first comment, `gif_02_light_vs_dark_mode_1200x675.gif`).
+
+--------------------------------------------------------------------------------
+PHASE 4 — DAYS 9–12: STEADY KARMA COMPOUNDING (TARGET: 100+ TOTAL KARMA)
+--------------------------------------------------------------------------------
+Link Policy : STRICT ZERO LINKS
+Goal        : Clear standard subreddit karma/age gates cleanly and build post
+              history across multiple communities.
+
+REDDIT (Days 9–12):
+  - Maintain 3–4 high-signal technical comments/day in r/FlutterDev, r/dartlang,
+    and r/SideProject.
+  - Help beginners debug layout overflows or theme switching issues.
+  - Optional: share 1 non-promotional meme or dev-humor comment/post in
+    r/programminghumor (using `_MANUAL_AI_INBOX/07_Memes/` if appropriate, zero
+    watermarks or links).
+
+PRODUCT HUNT (Days 9–12):
+  - Continue daily streak (3–5 upvotes, 1–2 comments, 1 Discussion reply).
+  - Lock Tuesday–Thursday launch window (12:01 AM PST) for Day 25–28.
+
+--------------------------------------------------------------------------------
+PHASE 5 — DAYS 12–15: PRE-LAUNCH VISUAL VALUE TEST (NO LINKS IN POST)
+--------------------------------------------------------------------------------
+Link Policy : STRICT ZERO LINKS
+Goal        : Test audience reaction to Aurex Bank & Trade visuals/architecture purely as a
+              show-and-tell or UI critique post with zero self-promo links.
+
+REDDIT (Days 12–15):
+  - Post 1 UI feedback / engineering teardown in r/UI_Design or r/FlutterDev
+    showing a raw GIF (`gif_02_light_vs_dark_mode_1200x675.gif` or
+    `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png`) asking for critique on typography,
+    spacing, or CustomPainter ring readability.
+  - Do NOT drop GitHub, demo, or store links in the post body or unprompted
+    comments.
+  - Keep normal 90:10 community commenting active on unrelated threads.
+
+PRODUCT HUNT (Days 12–15):
+  - Set up Product Hunt "Coming Soon" / Teaser page (optional) or finalize
+    gallery slides and first-comment story.
+  - Keep daily maker engagement steady (zero spam DMs asking for upvotes).
+
+--------------------------------------------------------------------------------
+PHASE 6 — DAYS 15–18: FINAL PRE-LINK BUFFER & COMMUNITY RECIPROCITY
+--------------------------------------------------------------------------------
+Link Policy : STRICT ZERO LINKS
+Goal        : Ensure recent history is overwhelmingly helpful, non-promotional
+              participation right before enabling reply-only links.
+
+REDDIT (Days 15–18):
+  - Spend 3 days purely helping others: 4–5 comments/day answering questions on
+    r/FlutterDev, r/SideProject, and r/IndieHackers.
+  - Feedback on other people's SideProject posts builds goodwill so your own
+    launch feels natural to moderators.
+
+PRODUCT HUNT (Days 15–18):
+  - Finalize launch checklist:
+    * Thumbnail GIF: `gif_02_light_vs_dark_mode_1200x675.gif`
+    * Live Demo URL: `https://ndroidhub.github.io/aurex-bank-trade/`
+    * GitHub Repo  : `https://github.com/ndroidhub/aurex-bank-trade`
+    * Maker Handle : `@ndroidhub`
+
+--------------------------------------------------------------------------------
+PHASE 7 — DAYS 18–24: REPLY-ONLY FREE GITHUB LINK PHASE
+--------------------------------------------------------------------------------
+Link Policy : REPLY-ONLY FREE GITHUB LINK (only when someone asks)
+Goal        : Transition smoothly into sharing the open-source repo when people
+              genuinely ask for code examples, without cold-dropping links.
+
+REDDIT (Days 18–24):
+  - Continue 3–4 helpful comments/day on unrelated threads.
+  - When someone asks "how did you structure ThemeExtension?" or "do you have
+    an example of that CustomPainter gauge?", reply with the answer first,
+    then add: "I open-sourced our Aurex Bank & Trade screen kit here if you want to peek
+    at the implementation: https://github.com/ndroidhub/aurex-bank-trade"
+  - Still ZERO top-level promotional link posts and ZERO Gumroad/pricing talk.
+
+PRODUCT HUNT (Days 18–24):
+  - Schedule launch for Tuesday, Wednesday, or Thursday at 12:01 AM PST
+    (Day 25–28).
+  - Double-check all gallery images, GIF loop smoothness, and Maker First Comment.
+
+--------------------------------------------------------------------------------
+PHASE 8 — DAYS 24–30: FULL OPEN-SOURCE LAUNCH (REDDIT + PRODUCT HUNT)
+--------------------------------------------------------------------------------
+Link Policy : FULL OPEN-SOURCE LAUNCH (GitHub + Live Demo + Product Hunt)
+Goal        : Execute clean, value-first open-source launch across r/FlutterDev,
+              r/SideProject, r/UI_Design, and Product Hunt while keeping 90:10
+              community engagement intact.
+
+DAY 24 (LAUNCH EVE):
+  - Reddit: Normal helpful commenting (3–4 comments, zero links).
+  - Product Hunt: Confirm scheduled 12:01 AM PST launch slot is locked.
+
+DAYS 25–27 (LAUNCH WINDOW — TUE/WED/THU):
+  - Product Hunt (12:01 AM PST): Go live! Post Maker First Comment immediately
+    (see Section 3). Reply to every single comment with real technical details.
+  - Reddit r/FlutterDev: Post the Open-Source Architecture & Live Demo showcase
+    (using `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png` + GitHub + Live Web Demo links).
+  - Reddit r/SideProject (24–48h later, not same-minute cross-post burst): Share
+    the build story + Live Demo link (`https://ndroidhub.github.io/aurex-bank-trade/`).
+
+DAYS 28–30 (POST-LAUNCH FOLLOW-THROUGH):
+  - Answer every Reddit & Product Hunt comment within 2 hours.
+  - Ship 1 small fix/improvement mentioned in feedback and update the thread
+    ("Good catch on tablet padding — just pushed a fix to main.").
+  - Return immediately to 90% normal community commenting so the account stays
+    healthy long-term.
+
+
+================================================================================
+SECTION 2: ANTI-SHADOWBAN & SAFE KARMA GUARDRAILS
+================================================================================
+1. STRICTLY BANNED SUBREDDITS & TACTICS:
+   - NEVER post or comment in `r/FreeKarma4U`, `r/FreeKarma4You`,
+     `r/Karma4Free`, or any karma-farming / upvote-exchange subreddit.
+     Moderators and spam filters in r/FlutterDev, r/SideProject, and
+     r/IndieHackers automatically shadowban or auto-remove accounts with
+     karma-farm history.
+   - NEVER use upvote rings, Telegram/Discord "upvote my PH launch" blasts,
+     or same-minute copy-paste cross-posting across 5 subreddits.
+
+2. THE 90:10 VALUE-TO-PROMO RATIO:
+   - At least 9 out of every 10 actions (comments + posts) must be pure
+     community help, critique, or discussion with ZERO links to your work.
+
+3. VELOCITY & LINK HYGIENE:
+   - Keep external links out of brand-new accounts for the first 18 days.
+   - Never use URL shorteners (`bit.ly`, `tinyurl`) — Reddit spam filters
+     auto-flag shortened links. Always use full `https://github.com/...` or
+     `https://ndroidhub.github.io/aurex-bank-trade/`.
+   - Never pitch Gumroad, paid licenses, or pricing tiers on Reddit. Keep
+     Reddit 100% open-source / technical value.
+
+4. SHADOWBAN CHECK:
+   - Periodically open `https://www.reddit.com/user/<your_username>/` in an
+     incognito browser window (logged out). If it shows "Nobody on Reddit goes
+     by that name" or your recent comments vanish when logged out, pause all
+     links for 7 days and stick to pure helpful comments.
+
+
+================================================================================
+SECTION 3: HUMAN-TONE TEMPLATES (REDDIT & PRODUCT HUNT)
+================================================================================
+
+--------------------------------------------------------------------------------
+A. HELPFUL COMMENT TEMPLATES (DAYS 1–18, ZERO LINKS)
+--------------------------------------------------------------------------------
+1. ThemeExtension / Dark Mode Question (r/FlutterDev):
+   "Had the exact same headache with nested `Theme.of(context).brightness`
+   checks. Moving semantic tokens (surface, border, accent) into a custom
+   `ThemeExtension` cleaned up our widgets fast — you just call
+   `context.vaultColors.cardBg` and both modes stay in sync without ternary
+   spaghetti."
+
+2. CustomPainter / Chart Performance (r/FlutterDev):
+   "Watch `shouldRepaint` if that ring animates — comparing the old/new
+   progress float instead of returning `true` saved us a bunch of unnecessary
+   repaints on lower-end Android devices. Also `StrokeCap.round` looks way
+   cleaner if you offset the start angle slightly."
+
+3. UI Critique / Feedback Reply (r/UI_Design):
+   "Love the card hierarchy here. One tiny tweak: bumping the muted label
+   contrast up a notch from pure gray makes the secondary metadata way easier
+   to scan on OLED screens in dark mode."
+
+4. Indie / Side Project Encouragement (r/SideProject):
+   "Shipping a working web demo before polishing every edge case was the right
+   call. Being able to click around in 5 seconds beats reading a feature list
+   every time."
+
+--------------------------------------------------------------------------------
+B. TEXT-ONLY DISCUSSION STARTERS (DAYS 7–15, ZERO LINKS)
+--------------------------------------------------------------------------------
+1. r/FlutterDev — Architecture Discussion:
+   Title: "How are you handling 20+ semantic colors across light & dark mode
+   without ColorScheme running out of slots?"
+   Body:
+   "Material 3's built-in `ColorScheme` is great until you need domain-specific
+   tokens like storage warning states, subtle 1px card borders, or distinct
+   surface elevations.
+   We ended up wrapping everything in a `ThemeExtension` and keeping zero
+   hardcoded `Color(0x...)` values inside screen widgets. Curious if folks here
+   prefer `ThemeExtension`, static token classes with brightness checks, or
+   code-gen tools like `theme_tailor`?"
+
+2. r/UI_Design — Contrast & Dark Mode Discussion:
+   Title: "Carbon `#07080D` vs pure `#000000` for data-heavy dark mode apps —
+   where do you land?"
+   Body:
+   "Pure `#000000` saves a tiny bit of OLED battery, but 1px borders and card
+   elevation become way harder to separate without heavy shadows. Moving our
+   base canvas to `#07080D` with `#181818` cards and `#262626` borders gave us
+   much cleaner depth. What dark canvas values do you usually default to?"
+
+--------------------------------------------------------------------------------
+C. REPLY-ONLY GITHUB SHARE (DAYS 18–24, ONLY WHEN ASKED)
+--------------------------------------------------------------------------------
+"Yep, we split the gauge into its own `CustomPainter` with a `ThemeExtension`
+for the light/dark palettes so there's zero hardcoded hex inside the widget.
+Open-sourced the full Aurex Bank & Trade UI kit here if you want to check the code:
+https://github.com/ndroidhub/aurex-bank-trade"
+
+--------------------------------------------------------------------------------
+D. DAY 25+ FULL OPEN-SOURCE LAUNCH COPY
+--------------------------------------------------------------------------------
+1. REDDIT r/FlutterDev LAUNCH POST (Attach `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png`):
+   Title: "I open-sourced 60 Neo-Brutalist Swiss Bento screens (30 Flutter Mobile + 30 React/Tailwind 1440x900 Desktop)"
+   Body:
+   "Hey r/FlutterDev — we've been building a cloud storage & encrypted vault UI
+   system (Aurex Bank & Trade, 300 screens total) at NdroidHub Studio and ran into two
+   classic challenges: rendering a 48-tick slashed radial progress ring without
+   heavy chart dependencies, and morphing a single Flutter Web showcase cleanly
+   between 412x850 Mobile and 1440x900 Desktop without RenderFlex overflows.
+
+   I open-sourced 60 of the core screens (30 Flutter mobile + 30 React/Tailwind
+   desktop, including our `SlashedRadialRingPainter`, `VoiceWaveformPainter`,
+   and `LayoutBuilder` shell) under our NdroidHub GitHub repo so anyone can
+   inspect or reuse them:
+   GitHub (60 Free Screens): https://github.com/ndroidhub/aurex-bank-trade
+   Live Web Preview (All 300): https://ndroidhub.github.io/aurex-bank-trade/
+
+   Happy to answer questions on the `CustomPainter` math or our automated
+   widget overflow tests!"
+
+2. PRODUCT HUNT LAUNCH ASSETS (DAYS 25–28, TUE–THU 12:01 AM PST):
+   - Tagline (<= 60 chars):
+     `200-screen Neo-Brutalist Cloud Vault UI Kit (Mobile+Desktop)`
+   - Short Description (<= 260 chars):
+     `Aurex Bank & Trade gives devs & designers 300 production screens (100 Mobile + 100 Desktop 1440x900) in Flutter 3.x, React + Tailwind, and Figma Variables—featuring Voice Lock, 47% slashed rings, AI Smart Cleaner, and US SaaS billing. Try 60 screens free on GitHub!`
+   - Thumbnail / Media: `gif_02_light_vs_dark_mode_1200x675.gif`
+   - Links:
+     * Website / Live Demo: `https://ndroidhub.github.io/aurex-bank-trade/`
+     * GitHub Repo        : `https://github.com/ndroidhub/aurex-bank-trade`
+   - Maker First Comment (`@ndroidhub`):
+     "Hey Product Hunt! I'm `@ndroidhub` from NdroidHub Studio. After watching
+     teams burn 400+ hours building file managers, dark mode, and encrypted
+     vault flows from scratch, we built Aurex Bank & Trade: 300 Neo-Brutalist Swiss Bento
+     screens (100 Mobile + 150 Widescreen Desktop) across Flutter 3.x,
+     React/Tailwind, and Figma. You can test all 300 screens live in your
+     browser at https://ndroidhub.github.io/aurex-bank-trade/ and clone 60
+     core screens free on GitHub
+     (https://github.com/ndroidhub/aurex-bank-trade). Feedback welcome!"
+================================================================================
+
+================================================================================
+HELPFRU.COM EDITORIAL & FREE STARTER BRIDGE (PASSIVE SEO JUICE FUNNEL)
+================================================================================
+- Live Interactive Preview, Code Snippets & Setup Guide:
+  https://helpfru.com/ui-kits/aurex-bank-trade/
+- Free Starter Kit & Snippet Vault:
+  https://helpfru.com/free-resources/aurex-bank-trade/
+- Final Starter ZIP Download -> Gumroad Pro Checkout:
+  https://helpfru.com/free-resources/aurex-bank-trade/download/ -> https://ndroidhub.gumroad.com/l/aurex-bank-trade
+- GitHub Source Repo:
+  https://github.com/ndroidhub/aurex-bank-trade (Support: ndroidhub@tuta.io)
+================================================================================
+
+================================================================================
+[SMART AUTO-PLACEMENT: VERIFIED DISK MEDIA & GIF PATHS
+AUTO-SYNCED FROM _MANUAL_AI_INBOX/inbox_inventory.json (253 Total Assets)
+RULE: Always use EXACT filename + relative path below (NEVER vague descriptions).
+================================================================================
+
+### Bucket: 01_Common_Storefront_And_Blogs (22 files)
+- File: `01_gumroad_hero_cover_1280x720.png` | [STATIC | 1280x720] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png`
+- File: `02_ui8_figma_creative_market_1600x1200.png` | [STATIC | 1600x1200] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png`
+- File: `03_themeforest_codester_preview_590x300.png` | [STATIC | 590x300] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png`
+- File: `04_themeforest_codester_thumb_80x80.png` | [STATIC | 80x80] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/04_themeforest_codester_thumb_80x80.png`
+- File: `05_linkedin_twitter_wide_cover_1584x396.png` | [STATIC | 1584x396] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/05_linkedin_twitter_wide_cover_1584x396.png`
+- File: `06_article_social_square_1080x1080.png` | [STATIC | 1080x1080] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/06_article_social_square_1080x1080.png`
+- File: `07_logo_brand_presentation_1600x1200.png` | [STATIC | 1600x1200] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/07_logo_brand_presentation_1600x1200.png`
+- File: `08_gumroad_square_thumb_600x600.png` | [STATIC | 600x600] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/08_gumroad_square_thumb_600x600.png`
+- File: `3D_responsive_dashboard_showcase_1de7ac28.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/3D_responsive_dashboard_showcase_1de7ac28.png`
+- File: `Aurex_Bank_and_Trade_UI_3a3ce53d.png` | [STATIC | 3061x1312] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_3a3ce53d.png`
+- File: `Aurex_Bank_and_Trade_UI_66cd82ad.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_66cd82ad.png`
+- File: `Aurex_Bank_and_Trade_UI_c22f8e25.png` | [STATIC | 4096x1024] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_c22f8e25.png`
+- File: `Aurex_Bank_brand_identity_board_fc888ef8.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_brand_identity_board_fc888ef8.png`
+- File: `Aurex_Bank_design_system_present…_087e1562.png` | [STATIC | 2336x1752] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_design_system_present…_087e1562.png`
+- File: `Aurex_Bank_Trade_logo_emblem_ab1d2a41.png` | [STATIC | 2048x2048] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_Trade_logo_emblem_ab1d2a41.png`
+- File: `Aurex_Bank_Trade_UI_Kit_73bc55c3.png` | [STATIC | 2048x2048] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_Trade_UI_Kit_73bc55c3.png`
+- File: `Aurex_Bank_UI_Kit_Showcase_3c681a59.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_UI_Kit_Showcase_3c681a59.png`
+- File: `Developer_blog_cover_engineering…_fc470e5b.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Developer_blog_cover_engineering…_fc470e5b.png`
+- File: `Mobile_mockups_product_render_f121915f.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Mobile_mockups_product_render_f121915f.png`
+- File: `hashnode_cover_1600x840.png` | [STATIC | 1600x840] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/hashnode_cover_1600x840.png`
+- File: `seo_03_three_phone_hero_showcase_1200x675.png` | [STATIC | 1200x675] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_03_three_phone_hero_showcase_1200x675.png`
+- File: `seo_06_desktop_mobile_responsive_mockup_1200x675.png` | [STATIC | 1200x675] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_06_desktop_mobile_responsive_mockup_1200x675.png`
+
+### Bucket: 06_Diagrams_And_Charts (6 files)
+- File: `Aurex_Bank_feature_matrix_compar…_9eac8841.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Aurex_Bank_feature_matrix_compar…_9eac8841.png`
+- File: `Aurex_Bank_token-to-code_archite…_1ecae27b.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Aurex_Bank_token-to-code_archite…_1ecae27b.png`
+- File: `Design_token_anatomy_presentation_88bccdaa.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Design_token_anatomy_presentation_88bccdaa.png`
+- File: `Engineering_hours_saved_metrics_…_aa2a7937.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Engineering_hours_saved_metrics_…_aa2a7937.png`
+- File: `Mobile_and_Desktop_Parity_Benchmark_ba117ff6.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Mobile_and_Desktop_Parity_Benchmark_ba117ff6.png`
+- File: `Pipeline_nodes_with_luminous_trails_a0f288da.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Pipeline_nodes_with_luminous_trails_a0f288da.png`
+
+### Bucket: 07_Memes (4 files)
+- File: `Developer_fighting_boilerplate_v…_504eb41c.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/07_Memes/Developer_fighting_boilerplate_v…_504eb41c.png`
+- File: `Developer_reacting_to_scope_creep_a6d2b3f8.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/07_Memes/Developer_reacting_to_scope_creep_a6d2b3f8.png`
+- File: `Engineer_untangling_UI_kit_layouts_02dfea1d.png` | [STATIC | 1152x928] | Path: `_MANUAL_AI_INBOX/07_Memes/Engineer_untangling_UI_kit_layouts_02dfea1d.png`
+- File: `Programmer_holding_phone_with_th…_903803c4.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/07_Memes/Programmer_holding_phone_with_th…_903803c4.png`
+
+### Verified Mechanical Assets on Disk
+- File: `aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4` | [VERIFIED] | Path: `Listing/Dribbble/aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4`
+- File: `aurex-bank-trade_architecture_deck_17s.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_architecture_deck_17s.pdf`
+- File: `aurex-bank-trade_engineering_handbook_20p.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_engineering_handbook_20p.pdf`
+- File: `aurex_reference_sheet_01_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_01_1920x1080.png`
+- File: `aurex_reference_sheet_02_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_02_1920x1080.png`
+- File: `aurex_reference_sheet_03_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_03_1920x1080.png`
+

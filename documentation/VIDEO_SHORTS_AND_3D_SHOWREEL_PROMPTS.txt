@@ -1,0 +1,189 @@
+================================================================================
+AI VIDEO GENERATION DIRECTIVE — SINGLE-TURN SEPARATE COPY-PASTE BOXES RULE
+================================================================================
+MANDATORY INSTRUCTION FOR ANY AI READING THIS FILE:
+1. SINGLE-TURN OUTPUT, STRICTLY SEPARATE CODE BOXES:
+   - When the user asks for the 3D Showreel prompts, output ALL 3 prompts in a SINGLE response immediately (do NOT ask the user to ask 3 separate times), placing each prompt inside its own completely separate, individually closed triple-backtick code block (` ```text ... ``` `) separated by clear headings (`### Video 1 of 3`, `### Video 2 of 3`, `### Video 3 of 3`) so the user can click Copy on each of the 3 boxes individually.
+   - NEVER combine multiple videos into one single code block or merge their scenes together.
+2. STRICT SEPARATION RULE (VIDEO GENERATION PROMPTS vs. PLATFORM POSTING COPY):
+   - NEVER mix video generation prompts into platform posting descriptions, and NEVER combine video prompts and Dribbble/Behance posting copy into a single block.
+   - Always output Part 1: Standalone Video Generation Prompt (```text ... ```) in its own isolated copy-paste code box first, and Part 2: Separate Platform Posting Copy (Title, Media Upload Order, Description, Tags) in a completely separate section below it.
+5. REFERENCE SHEETS (3 IMAGES = 15 ULTRA-SHARP 1×5 MOBILE SCREENS):
+   - `Shorts_Reels/00_video_reference_sheets/ref_sheet_01_hero_and_auth_5screens.png` (002 '47%', 008 Password/Voice, 015 Home Light '47%'/'120.3 of 254 GB'/'Chase_Q3_Treasury_Statement.pdf', 016 Home Dark #07080D, 020 Manage Folders '63%')
+   - `Shorts_Reels/00_video_reference_sheets/ref_sheet_02_analytics_ai_vault_5screens.png` (031 Upload Queue, 051 Storage Analytics, 053 AI Smart Cleaner '18.4 GB Reclaimable', 058 Private Safe 'SHA-256 Verified', 080 VaultAI Copilot)
+   - `Shorts_Reels/00_video_reference_sheets/ref_sheet_03_security_billing_tokens_5screens.png` (073 RBAC Matrix, 100 Security Score '96/100', 101 SaaS Tiers '$9.99'/'$29.99', 105 US Checkout '$10.85'/Chase '•••• 4829', 150 Design System Specimen #FF2A6D/#07080D)
+
+================================================================================
+=== FOOTER VIDEO PROMPT 0B (1956x366 DRIBBBLE "GET IN TOUCH" KINETIC AGENCY FOOTER — MP4 ONLY) ===
+================================================================================
+Local Auto-Renderer: `python D:\flutter screens\_MASTER_NDROIDHUB_BLUEPRINT\footer_reel_renderer.py --project-root "Project Path"` (outputs 1956x366, 30fps, 16.80s MP4-ONLY into `Listing/Dribbble/<slug>_agency_lets_talk_footer_1956x366.mp4` — NEVER into `Listing/Behance/`).
+```text
+1956x366 widescreen agency footer banner, 30fps, exact 16.80s (504 frames) seamless 4-scene MP4.
+4-Scene Choreography mixing 50% Mobile + 50% Desktop (Dark + Light) screens: (1) 4-column alternating vertical masonry, (2) horizontal conveyor Right-to-Left, (3) horizontal conveyor Left-to-Right, (4) -10 deg tilted multi-column masonry over `Dark Hex` moody scrim.
+Kinetic Typography: 4-beat sequence (`UI/UX DESIGN` -> `FLUTTER & REACT` -> `FIGMA SYSTEMS` -> `LET'S TALK!`) with smooth cubic ease-out per-letter baseline slot-mask reveal & downward exit in crisp `#FFFFFF` (zero flicker).
+```
+
+================================================================================
+=== HERO VIDEO PROMPT 0 (BEHANCE SEAMLESS HERO + TOP PILL MENU + BOTTOM MELT) ===
+================================================================================
+Behance Style Background Color Lock: `#07080D` (Use this exact hex in Behance -> Edit Project -> Styles -> Background Color so the video melts 100% invisibly into the case study).
+```text
+16:9 widescreen 1920x1080, 60fps, exact 15.0s, seamless Behance Hero Case Study Video.
+Background & Seamless Blend Lock: Deep `#07080D` studio atmosphere with subtle rim lighting; the BOTTOM 20% and outer edges MUST smoothly gradient-fade and melt into solid `#07080D` so there is ZERO hard border or visible video edge when placed on a `#07080D` Behance page.
+Top Integrated Menu Header (inside upper safe area):
+- Top-Left: Two translucent dark glass pill badges (`Mobile + Desktop UI` and `Short Niche`).
+- Top-Center: Attached Project Logo emblem paired with crisp `Aurex Bank & Trade` wordmark, seamlessly lit by the background.
+- Top-Right: Two translucent dark glass pill badges (`UX/UI` and `Case study`).
+Hero Stage & Motion:
+- Center-to-bottom-left: Bold high-contrast display headline (`Aurex Bank & Trade` / `Niche Tagline`) over a subtle moody studio backdrop showcasing the attached Mobile (390x844) + Desktop (1440x900) UI screens in `#FF2A6D` and `Warm Accent Hex` with smooth floating parallax and micro-interactions.
+- Zero watermarks, zero external borders, zero abrupt cuts — seamless `#07080D` bottom melt throughout all 15 seconds.
+```
+
+================================================================================
+=== VIDEO PROMPT 1 OF 3 === (16:9 Widescreen Core Features Showreel — Exact 15.0s)
+================================================================================
+Save Filename: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png` (Universal pattern: `<app_slug>_02_features_walkthrough_16x9_15s.mp4`)
+```text
+STRICT ZERO-HALLUCINATION LOCK: Reconstruct and animate ONLY the exact mobile screens, numbers, icons, and Bento cards visible in my 3 attached reference images. Do NOT invent, add, or alter any UI component, widget, or label, and NEVER display any reference sheet as a flat collage. Strictly ban rendering any floating labels, screen numbers, coordinates, or watermarks anywhere in the frame.
+
+16:9 widescreen 1920x1080, 60fps, exact 15.0s. Bright architectural studio (#F1F5F9 to #CBD5E1), soft overhead lighting, zero background grids, zero text overlays, zero watermarks.
+- [0.0s–3.5s]: Close-up on a sleek 3D titanium smartphone showing the onboarding storage screen snapping smoothly into the Crimson Pulse home dashboard as the 47% slashed radial ring floats forward toward the camera with live micro-interactions.
+- [3.5s–8.5s]: Rapid, rhythmic 0.2s–0.3s quick-flick screen cuts cycling energetically across all extracted mobile screens, paired with dynamic floating component pop-outs (Crimson Pulse Bento cards, Obsidian dark cards, 18.4 GB AI cleaner bars, and SHA-256 Verified safe cards).
+- [8.5s–12.5s]: Three staggered 3D smartphones showcase the Private Safe, VaultAI Copilot, 96/100 Security Score, SaaS pricing tiers ($9.99/$29.99), and US Checkout ($10.85) with crisp 0.2s–0.3s quick-flick cuts.
+- [12.5s–15.0s]: Symmetric three-phone hero lockup displaying the Light home dashboard, Obsidian Dark home dashboard, and Manage Folders hub with clean studio rim lighting. Strictly zero text overlays, zero screen numbers, zero watermarks.
+```
+
+================================================================================
+=== VIDEO PROMPT 2 OF 3 === (16:9 Multi-Stack Tech & Light/Dark — Exact 15.0s)
+================================================================================
+Save Filename: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png` (Universal pattern: `<app_slug>_03_tech_light_dark_16x9_15s.mp4`)
+```text
+STRICT ZERO-HALLUCINATION LOCK: Reconstruct and animate ONLY the exact mobile screens, numbers, icons, and Bento cards visible in my 3 attached reference images. Preserve every pixel of the 47% slashed ring, Crimson Pulse (#FF2A6D) cards, Obsidian (#07080D) dark cards, 'SHA-256 Verified' badge, '18.4 GB' AI cleaner bars, '96/100' security ring, and '$9.99'/'$10.85' US checkout cards. Do NOT invent, add, or alter any UI component, widget, or label, and strictly ban any floating labels, screen numbers, coordinates, or watermarks.
+
+16:9 widescreen 1920x1080, 60fps, exact 15.0s. Bright #F1F5F9 to #CBD5E1 studio flipping to #07080D Obsidian during Dark Mode. Zero text overlays, zero background grids, zero watermarks.
+- [0.0s–3.5s]: Centered titanium smartphone displaying the Light home dashboard performs a smooth 360-degree horizontal spin, flipping seamlessly mid-turn into the Obsidian Dark home dashboard.
+- [3.5s–7.0s]: Three-quarter isometric camera on the Design System token specimen with five physical Bento layers separating gently forward in depth, showcasing #FF2A6D, #00D2FF, #07080D, #D9D9D9, and #FFFFFF.
+- [7.0s–12.0s]: Rapid, rhythmic 0.2s–0.3s quick-flick screen cuts cycling energetically across all extracted mobile screens (onboarding, voice password, light/dark dashboards, folders, analytics, cleaner, private safe, RBAC, copilot, security score, SaaS checkout, and tokens) with floating card pop-outs and live micro-interactions.
+- [12.0s–15.0s]: Dual Light and Dark smartphone hero lockup holding steady in studio space. Strictly zero text overlays, zero screen numbers, zero watermarks.
+```
+
+================================================================================
+=== VIDEO PROMPT 3 OF 3 === (1280×1040 Safe-Zone 3D Cover Showreel — Exact 15.0s)
+================================================================================
+Save Filename: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png` (Universal pattern: `<app_slug>_01_dribbble_safezone_1280x1040_15s.mp4`)
+```text
+STRICT ZERO-HALLUCINATION LOCK: Reconstruct and animate ONLY the exact mobile screens, numbers, icons, and Bento cards visible in my 3 attached reference images. Do NOT invent, add, or alter any UI component, widget, or label, and NEVER display any reference sheet as a flat collage. Strictly ban rendering any floating labels, screen numbers, coordinates, or watermarks anywhere in the frame.
+
+Widescreen studio canvas, 60fps, exact 15.0s, bright #F1F5F9 to #CBD5E1 backdrop. STRICT CENTRAL-SQUARE FRAMING: keep ALL 3D smartphones, cursor interactions, and floating Bento cards tightly centered inside the middle square stage with wide, completely empty studio margins on the far left and far right so nothing ever crosses outside a 1280x1040 Dribbble cover crop.
+- [0.0s–3.0s]: Centered titanium smartphone rises smoothly in the middle of the frame showing the Light home dashboard as a sleek pointer cursor hovers over the 47% Slashed Radial Ring, lifting the ring card slightly forward toward the camera.
+- [3.0s–6.5s]: Live cursor hover triggers isolated UI card pop-outs (Crimson Pulse Bento cards, 18.4 GB AI Smart Cleaner card, SHA-256 Verified Private Safe badge, and 96/100 Security Score ring) hovering cleanly around the centered smartphone inside the safe central square.
+- [6.5s–10.5s]: Rapid, rhythmic 0.2s–0.3s quick-flick screen cuts cycling energetically across all extracted mobile screens, followed by a crisp daylight-to-dark-mode wipe transitioning the centered backdrop and UI seamlessly into Obsidian Dark Mode.
+- [10.5s–15.0s]: Centered dual-phone fan opening into a balanced three-phone hero hold (Light home dashboard, Obsidian Dark home dashboard, and AI Smart Cleaner) tightly framed inside the central safe square with wide empty studio margins on both sides. Strictly ZERO floating labels, ZERO screen numbers, ZERO coordinates, ZERO box borders, ZERO watermarks.
+```
+
+================================================================================
+=== SHORT/REEL PROMPT 1 OF 10 === (9:16 Vertical, 13.5s — Slashed Radial Ring)
+
+================================================================================
+HELPFRU.COM EDITORIAL & FREE STARTER BRIDGE (PASSIVE SEO JUICE FUNNEL)
+================================================================================
+- Live Interactive Preview, Code Snippets & Setup Guide:
+  https://helpfru.com/ui-kits/aurex-bank-trade/
+- Free Starter Kit & Snippet Vault:
+  https://helpfru.com/free-resources/aurex-bank-trade/
+- Final Starter ZIP Download -> Gumroad Pro Checkout:
+  https://helpfru.com/free-resources/aurex-bank-trade/download/ -> https://ndroidhub.gumroad.com/l/aurex-bank-trade
+- GitHub Source Repo:
+  https://github.com/ndroidhub/aurex-bank-trade (Support: ndroidhub@tuta.io)
+================================================================================
+
+================================================================================
+[SMART AUTO-PLACEMENT: VERIFIED DISK MEDIA & GIF PATHS
+AUTO-SYNCED FROM _MANUAL_AI_INBOX/inbox_inventory.json (253 Total Assets)
+RULE: Always use EXACT filename + relative path below (NEVER vague descriptions).
+================================================================================
+
+### Bucket: 02_Behance (62 files)
+- File: `Access_control_presentation_screens_5f4dfb9f.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Access_control_presentation_screens_5f4dfb9f.png`
+- File: `AI_operations_screen_workflow_au…_88ee5506.png` | [STATIC | 1152x928] | Path: `_MANUAL_AI_INBOX/02_Behance/AI_operations_screen_workflow_au…_88ee5506.png`
+- File: `AI_telemetry_cards_display_78c75101.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/AI_telemetry_cards_display_78c75101.png`
+- File: `Atomic_Bento_Primitives_UI_Compo…_c3aebf2f.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Atomic_Bento_Primitives_UI_Compo…_c3aebf2f.png`
+- File: `Aurex_Bank_app_grand_closing_5519dbe1.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_app_grand_closing_5519dbe1.png`
+- File: `Aurex_Bank_checkout_flow_57491da9.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_checkout_flow_57491da9.png`
+- File: `Aurex_Bank_desktop_suite_display_26cbe19b.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_desktop_suite_display_26cbe19b.png`
+- File: `Aurex_Bank_dual_platform_screens_83a05271.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_dual_platform_screens_83a05271.png`
+- File: `Aurex_Bank_mobile_desktop_kit_584faaaf.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_mobile_desktop_kit_584faaaf.png`
+- File: `Aurex_Bank_mobile_frame_design_9b4f17ba.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_mobile_frame_design_9b4f17ba.png`
+- File: `Aurex_Bank_product_vision_narrative_a5ebeb39.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_product_vision_narrative_a5ebeb39.png`
+- File: `Aurex_Bank_security_console_gove…_e09a7c61.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_security_console_gove…_e09a7c61.png`
+- File: `Aurex_Bank_trade_UI_kit_58823631.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Aurex_Bank_trade_UI_kit_58823631.png`
+- File: `Auth_card_detailing_authenticati…_0714227e.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Auth_card_detailing_authenticati…_0714227e.png`
+- File: `Bespoke_custom_painters_live_tel…_7cabadf4.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Bespoke_custom_painters_live_tel…_7cabadf4.png`
+- File: `Card_introducing_embedded_AI_Cop…_8a2f1ef8.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Card_introducing_embedded_AI_Cop…_8a2f1ef8.png`
+- File: `Color_tokens_design_specimen_slab_4524cbc1.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Color_tokens_design_specimen_slab_4524cbc1.png`
+- File: `Desktop_Copilot_screen_for_Aurex_cd7fa3ce.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Desktop_Copilot_screen_for_Aurex_cd7fa3ce.png`
+- File: `Desktop_telemetry_executive_heat…_bb0ce9fe.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Desktop_telemetry_executive_heat…_bb0ce9fe.png`
+- File: `Desktop_workspace_and_mobile_com…_43881b20.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Desktop_workspace_and_mobile_com…_43881b20.png`
+- File: `Editorial_module_showcasing_nati…_228c0902.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Editorial_module_showcasing_nati…_228c0902.png`
+- File: `Enterprise_compliance_dashboard_…_9fb5bb55.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Enterprise_compliance_dashboard_…_9fb5bb55.png`
+- File: `Enterprise_governance_security_m…_34b5f201.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Enterprise_governance_security_m…_34b5f201.png`
+- File: `Enterprise_permission_matrix_aud…_70de46eb.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Enterprise_permission_matrix_aud…_70de46eb.png`
+- File: `Figma_design_system_showcase_e06f3957.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Figma_design_system_showcase_e06f3957.png`
+- File: `Floating_3D_glass_inspector_panel_960a3e9d.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Floating_3D_glass_inspector_panel_960a3e9d.png`
+- File: `Four_mobile_frames_studio_lineup_88d0df39.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Four_mobile_frames_studio_lineup_88d0df39.png`
+- File: `Information_architecture_navigat…_3785bf96.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Information_architecture_navigat…_3785bf96.png`
+- File: `Interactive_Mobile_Workflow_Cont…_5f9f3d20.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Interactive_Mobile_Workflow_Cont…_5f9f3d20.png`
+- File: `Interactive_SaaS_pricing_tier_sh…_78392e9a.png` | [STATIC | 1152x928] | Path: `_MANUAL_AI_INBOX/02_Behance/Interactive_SaaS_pricing_tier_sh…_78392e9a.png`
+- File: `Interactive_usage_slider_tier_ma…_92b8f87c.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Interactive_usage_slider_tier_ma…_92b8f87c.png`
+- File: `Light_and_dark_theme_comparison_96693867.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Light_and_dark_theme_comparison_96693867.png`
+- File: `Live_Design_Tokens_Studio_screen_af038984.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Live_Design_Tokens_Studio_screen_af038984.png`
+- File: `Live_Theme_Token_Switcher_6eb473c2.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Live_Theme_Token_Switcher_6eb473c2.png`
+- File: `Metric_module_displaying_enginee…_a0f77696.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Metric_module_displaying_enginee…_a0f77696.png`
+- File: `Mobile_analytics_screen_showcasi…_7589a044.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Mobile_analytics_screen_showcasi…_7589a044.png`
+- File: `Mobile_frames_showing_sign-in_sc…_44da1428.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Mobile_frames_showing_sign-in_sc…_44da1428.png`
+- File: `Mobile_onboarding_screens_presen…_36de7a04.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Mobile_onboarding_screens_presen…_36de7a04.png`
+- File: `Mobile_screens_displaying_AI_ass…_54a0da5f.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Mobile_screens_displaying_AI_ass…_54a0da5f.png`
+- File: `Mobile_workspace_app_showcase_d87e2f25.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Mobile_workspace_app_showcase_d87e2f25.png`
+- File: `Modern_SaaS_persona_chapter_display_fa583c22.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Modern_SaaS_persona_chapter_display_fa583c22.png`
+- File: `Modular_capability_matrix_workfl…_42f28ec6.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Modular_capability_matrix_workfl…_42f28ec6.png`
+- File: `Modular_desktop_bento_architecture_a2a1d38c.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Modular_desktop_bento_architecture_a2a1d38c.png`
+- File: `Multi-Pane_Desktop_Workspace_Dis…_9ae04203.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Multi-Pane_Desktop_Workspace_Dis…_9ae04203.png`
+- File: `Natural_language_copilot_commands_0b6fe3c4.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Natural_language_copilot_commands_0b6fe3c4.png`
+- File: `NdroidHub_Studio_custom_UI_banner_1f8b1f7c.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/NdroidHub_Studio_custom_UI_banner_1f8b1f7c.png`
+- File: `Product_engineering_design_proce…_07fa7ce5.png` | [STATIC | 1152x928] | Path: `_MANUAL_AI_INBOX/02_Behance/Product_engineering_design_proce…_07fa7ce5.png`
+- File: `Product_matrix_pricing_tiers_dis…_c330f107.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Product_matrix_pricing_tiers_dis…_c330f107.png`
+- File: `Real-Time_Sync_and_Live_Activity_875470be.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Real-Time_Sync_and_Live_Activity_875470be.png`
+- File: `SaaS_billing_summary_card_checkout_b7d3855f.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/SaaS_billing_summary_card_checkout_b7d3855f.png`
+- File: `Search_and_filter_UI_controls_479590e1.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Search_and_filter_UI_controls_479590e1.png`
+- File: `Security_score_gauge_displaying_96_4645c76b.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Security_score_gauge_displaying_96_4645c76b.png`
+- File: `Showcasing_3D_bento_UI_components_ff24cb81.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Showcasing_3D_bento_UI_components_ff24cb81.png`
+- File: `Single-URL_auto-adaptive_web_pre…_5a26616a.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Single-URL_auto-adaptive_web_pre…_5a26616a.png`
+- File: `Tactile_3D_color_swatch_cards_a02b112b.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Tactile_3D_color_swatch_cards_a02b112b.png`
+- File: `Team_collaboration_showcase_37bd5402.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Team_collaboration_showcase_37bd5402.png`
+- File: `Translucent_glass_KPI_cards_show…_856ae308.png` | [STATIC | 896x1200] | Path: `_MANUAL_AI_INBOX/02_Behance/Translucent_glass_KPI_cards_show…_856ae308.png`
+- File: `Typographic_scale_specimen_text_…_9b908059.png` | [STATIC | 768x1376] | Path: `_MANUAL_AI_INBOX/02_Behance/Typographic_scale_specimen_text_…_9b908059.png`
+- File: `Typography_system_display_specimen_92986841.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/Typography_system_display_specimen_92986841.png`
+- File: `US_SaaS_checkout_invoice_parity_63137495.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/US_SaaS_checkout_invoice_parity_63137495.png`
+- File: `UX_storytelling_module_problem_s…_f762f0fe.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/02_Behance/UX_storytelling_module_problem_s…_f762f0fe.png`
+- File: `Widescreen_desktop_workspace_com…_d2fe362b.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/02_Behance/Widescreen_desktop_workspace_com…_d2fe362b.png`
+
+### Bucket: 03_Dribbble (10 files)
+- File: `Aurex_Bank_Trade_UI_Kit_520b06ba.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Aurex_Bank_Trade_UI_Kit_520b06ba.png`
+- File: `Aurex_Bank_UI_Kit_display_3b21103d.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Aurex_Bank_UI_Kit_display_3b21103d.png`
+- File: `Aurex_bank_workspace_UI_design_c5e087be.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Aurex_bank_workspace_UI_design_c5e087be.png`
+- File: `Dual-phone_showcase_with_AI_cards_2c0b0fe0.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Dual-phone_showcase_with_AI_cards_2c0b0fe0.png`
+- File: `Light_and_dark_mode_showcase_da73fdeb.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Light_and_dark_mode_showcase_da73fdeb.png`
+- File: `Mobile_frame_orbited_by_widgets_dde1ab4c.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Mobile_frame_orbited_by_widgets_dde1ab4c.png`
+- File: `Mobile_frames_with_cursor_pointers_a6429756.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Mobile_frames_with_cursor_pointers_a6429756.png`
+- File: `Progress_rings_and_glowing_pills_33bb34fa.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Progress_rings_and_glowing_pills_33bb34fa.png`
+- File: `SaaS_billing_checkout_showcase_118b19e7.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/03_Dribbble/SaaS_billing_checkout_showcase_118b19e7.png`
+- File: `Studio_stage_holding_mobile_frames_fa62d5b5.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Studio_stage_holding_mobile_frames_fa62d5b5.png`
+
+### Verified Mechanical Assets on Disk
+- File: `aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4` | [VERIFIED] | Path: `Listing/Dribbble/aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4`
+- File: `aurex-bank-trade_architecture_deck_17s.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_architecture_deck_17s.pdf`
+- File: `aurex-bank-trade_engineering_handbook_20p.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_engineering_handbook_20p.pdf`
+- File: `aurex_reference_sheet_01_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_01_1920x1080.png`
+- File: `aurex_reference_sheet_02_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_02_1920x1080.png`
+- File: `aurex_reference_sheet_03_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_03_1920x1080.png`
+

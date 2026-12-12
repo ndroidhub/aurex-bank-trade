@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurex Bank & Trade — Buyer Documentation (NdroidHub Studio)</title>
+    <style>
+      body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background: #07080D; color: #F8FAFC; margin: 0; }
+      header { position: sticky; top: 0; background: #11131C; border-bottom: 1px solid rgba(255,255,255,0.08); padding: 14px 28px; display: flex; align-items: center; justify-content: space-between; }
+      .btn { background: #FF2A6D; color: #fff; padding: 10px 18px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 13px; }
+      main { max-width: 920px; margin: 36px auto; padding: 0 24px 60px; }
+      .card { background: #11131C; border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 24px; margin-bottom: 18px; }
+      code { background: #1A1D2B; padding: 2px 7px; border-radius: 6px; color: #00D2FF; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div><strong>Aurex Bank & Trade</strong> — 200 AAA Screens (100 Mobile + 100 Desktop)</div>
+      <a class="btn" href="../Done/00_aurex-bank-trade_Free_Starter_Kit.zip" download>Download ZIP ↗</a>
+    </header>
+    <main>
+      <div class="card">
+        <h2>1. Setup & Prerequisites</h2>
+        <p>Flutter <code>>=3.10.0</code>, Dart <code>>=3.0.0</code>, and Node.js <code>>=18.0.0</code> for <code>react_tailwind_kit/</code>.</p>
+      </div>
+      <div class="card">
+        <h2>2. Configuration</h2>
+        <p>Run <code>flutter pub get &amp;&amp; flutter run</code> for Mobile/Web and <code>npm install &amp;&amp; npm run dev</code> inside <code>react_tailwind_kit/</code>.</p>
+      </div>
+      <div class="card">
+        <h2>3. Android & iOS Bundle Identifiers</h2>
+        <p>Update <code>applicationId</code> in <code>android/app/build.gradle</code> and <code>PRODUCT_BUNDLE_IDENTIFIER</code> in Xcode.</p>
+      </div>
+      <div class="card">
+        <h2>4. Launcher Icons</h2>
+        <p>Drop a <code>1024x1024</code> PNG into <code>assets/icon/</code> and regenerate adaptive icons.</p>
+      </div>
+      <div class="card">
+        <h2>5. Theme Customization (Dark Default + Light Mode)</h2>
+        <p>Primary <code>#FF2A6D</code>, Dark Canvas <code>#07080D</code>, Light Canvas <code>#F6F7FB</code> in <code>lib/theme/aurex_theme.dart</code> and <code>tailwind.config.js</code>.</p>
+      </div>
+      <div class="card">
+        <h2>6. Release Signing & Support</h2>
+        <p>Sign Android JKS via <code>keytool</code> and iOS IPA via Xcode Organizer. Support: <code>ndroidhub@tuta.io</code>.</p>
+      </div>
+    </main>
+  </body>
+</html>

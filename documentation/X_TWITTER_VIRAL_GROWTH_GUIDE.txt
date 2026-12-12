@@ -1,0 +1,180 @@
+================================================================================
+Aurex — X (TWITTER) VIRAL GROWTH ENGINE & INTERACTIVE DAY-BASED PROMPT GUIDE
+Studio: NdroidHub Studio (@ndroidhub) | Support: ndroidhub@tuta.io
+Live Demo (200 Screens): https://ndroidhub.github.io/aurex-bank-trade/
+GitHub (60 Free Open-Source Screens): https://github.com/ndroidhub/aurex-bank-trade
+================================================================================
+
+================================================================================
+SECTION 0: AI INTERACTIVE DAY-TRIGGER & VISUAL MEME-READER INSTRUCTION
+================================================================================
+Whenever this file is uploaded to any chat and the user says:
+"X — Today is Monday / Tuesday / Wednesday / Thursday / Friday / Saturday / Sunday"
+(or uploads a developer meme image/GIF from Google or `_MANUAL_AI_INBOX/07_Memes/`),
+the AI MUST immediately execute these 3 exact rules:
+
+1. ASK OR READ THE DAY & OUTPUT TODAY'S 2-SLOT X SCHEDULE IMMEDIATELY:
+   - Identify today's day (Monday–Sunday) from the prompt (or ask "What day of the week is today?" if omitted).
+   - Output today's exact **2-Slot X Schedule** (spaced **3.5–4 hours apart**):
+     * **Slot 1 (Morning / Early Afternoon)**
+     * **Slot 2 (US Tier-1 Night Peak)**
+   - For each slot, provide: exact existing file paths (`Listing/LinkedIn/carousels/carousel_01..05/` top `4` PNGs, `_MANUAL_AI_INBOX/07_Memes/`, `Listing/LinkedIn/carousels/_fetched_assets/`, `_MANUAL_AI_INBOX/10_All_Animated_GIFs/`, `03_diagrams_and_charts/`, `04_device_mockups/`, or `_MANUAL_AI_INBOX/08_Google_Flow_Videos/`), ready-to-paste human senior-engineer copy (**ZERO external links inside the main tweet body**), **`0–1` hashtags maximum**, and a separate **Self-Reply Link Block** (`GitHub` + `Live Demo` ONLY — **NEVER Gumroad or sales pitches**).
+
+2. VISUAL MEME-READER & MEME FALLBACK RULE:
+   - **If the user uploads a meme image/GIF in chat:** Inspect the actual visual scene/text inside the uploaded meme, connect it naturally to real Flutter, React, Tailwind, or SaaS UI lessons, and write a punchy, human-voiced tweet + Self-Reply link block.
+   - **If the user did NOT upload a meme on a meme day:** Pick directly from `_MANUAL_AI_INBOX/07_Memes/` (`01_gumroad_hero_cover_1280x720.png`, `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png`, `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png`, `02_ui8_figma_creative_market_1600x1200.png`, `06_article_social_square_1080x1080.png`) or `Listing/LinkedIn/carousels/_fetched_assets/` (`drake.jpg`, `two_buttons.jpg`, `panik_kalm.png`, `this_is_fine.jpg`, `tuxedo_pooh.png`).
+
+3. DAILY SMART REPLY-GUY REMINDER (`15–30 MIN` WINDOW):
+   - Remind the user to spend `15–30 minutes` replying early (`5–7` thoughtful replies) on high-signal Flutter, React, Tailwind, Figma, and Indie Hacker founder posts with genuine code tips, UI comparisons, or relatable memes (**ZERO self-promo links in replies**).
+
+================================================================================
+SECTION 1: 7-DAY X (TWITTER) VIRAL GROWTH ROSTER
+================================================================================
+
+- **MONDAY:**
+  * **Slot 1 (4-Image Swipeable Grid):** Attach `slide_01.png`–`slide_04.png` from `Listing/LinkedIn/carousels/carousel_01_architecture/` (*300 Dual-Platform Screens: 100 Mobile + 100 Desktop*).
+  * **Slot 2 (Viral Meme):** Post `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png` (Gru "Move to AWS" vs. designing 300 quota & layout screens).
+
+- **TUESDAY:**
+  * **Slot 1 (High-Retention Engineering Thread — 5–7 Tweets):** *How We Eliminated RenderFlex Overflows Across 200 Screens* using `VaultScreenShell` + `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_03_three_phone_hero_showcase_1200x675.png` + `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png`.
+  * **Slot 2 (X Community Drop):** Post inside `Flutter Dev` or `Build in Public` with `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png`.
+
+- **WEDNESDAY:**
+  * **Slot 1 (15s Native 16:9 Video Clip):** Upload `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png` directly into X (NEVER a YouTube link).
+  * **Slot 2 (Viral Meme):** Post `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png` (`$103B` cloud billing shock vs. clear quota telemetry).
+
+- **THURSDAY:**
+  * **Slot 1 (4-Image Swipeable Grid):** Attach `slide_01.png`–`slide_04.png` from `Listing/LinkedIn/carousels/carousel_03_viral_mistakes_fixes/` (*5 UI Mistakes That Kill SaaS Retention*).
+  * **Slot 2 (Quote-Post Trend-Jack):** Quote a trending Flutter/React/UI thread with a sharp code snippet or `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/07_logo_brand_presentation_1600x1200.png`.
+
+- **FRIDAY:**
+  * **Slot 1 (High-Retention Thread — 5–7 Tweets):** *Zero-Package CustomPainters: 47% Slashed Ring + 56-Bar Voice Waveform* using `Listing/LinkedIn/carousels/carousel_02_tokens_painters/slide_02.png` & `slide_03.png`.
+  * **Slot 2 (Friday Deploy Meme):** Post `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/06_article_social_square_1080x1080.png` (`18.4 GB` AI Smart Cleaner) or `Listing/LinkedIn/carousels/_fetched_assets/this_is_fine.jpg`.
+
+- **SATURDAY:**
+  * **Slot 1 (4-Image Swipeable Grid):** Attach `slide_01.png`–`slide_04.png` from `Listing/LinkedIn/carousels/carousel_04_viral_saas_trends/` (*Why US SaaS Teams Ship Mobile + Web 3x Faster*).
+  * **Slot 2 (X Community Drop — `React Developers` / `UI/UX Design`):** Share `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_06_desktop_mobile_responsive_mockup_1200x675.png` + `design_tokens.json` lesson.
+
+- **SUNDAY:**
+  * **Slot 1 (15s Native 16:9 Video Clip):** Upload `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png` directly into X (Daylight Mist ↔ Obsidian Dark Mode).
+  * **Slot 2 (Weekly Open-Source Recap + Meme):** Post `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png` (burning PC backup humor) + link to the `60` free open-source screens in Self-Reply.
+
+================================================================================
+SECTION 2: ZERO-SHADOWBAN & ZERO-GUMROAD PROTOCOL
+================================================================================
+1. **ZERO External Links in Main Post Body:** Never put `https://...` URLs inside the main tweet or Tweet #1 of a thread (X throttles outbound-link tweets). Always put GitHub and Live Demo URLs strictly in the **Self-Reply**.
+2. **`0–1` Hashtags Maximum:** Use `0` or at most `1` natural hashtag (e.g., `#Flutter` or `#buildinpublic`). Zero hashtag stuffing.
+3. **`3.5–4 Hour` Spacing:** Never burst multiple main posts back-to-back.
+4. **First-30-Minute Reply Boost:** Stay active for `30 minutes` after posting to reply to comments (`150x` conversation algorithm boost).
+5. **100% Zero-Gumroad & Value-First Rule:** Never post Gumroad links, pricing tiers, or commercial sales pitches on X. Focus on organic follower growth, free open-source code, and Tier-1 client trust.
+
+================================================================================
+SECTION 3: READY-TO-POST TEMPLATES & SELF-REPLY LINK BLOCKS
+================================================================================
+
+--- 3.1 HIGH-RETENTION THREAD TEMPLATE (5 TWEETS — NO LINKS IN TWEET 1) ---
+- **Tweet 1 (Hook + Media: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png`):**
+  "Most UI kits stop at 15 static phone mockups—then break the second you need widescreen 1440×900 SaaS dashboards or OLED dark mode.
+  We engineered 300 dual-platform screens (100 Mobile + 100 Desktop) in Flutter 3.x & React Tailwind with 0 overflows.
+  Here's the exact architecture breakdown (and 60 free screens):"
+- **Tweet 2 (`VaultScreenShell` Code):**
+  "1/ Never eyeball layouts on one simulator. Every mobile screen wraps inside LayoutBuilder + SingleChildScrollView + ConstrainedBox, and automated CI pumps all routes at 390×844 asserting tester.takeException() == null."
+- **Tweet 3 (Zero-Package CustomPainters + `carousel_02_tokens_painters/slide_02.png`):**
+  "2/ Stop importing 400 KB chart libraries for one progress ring. Our 47% Slashed Radial Ring and 56-Bar Voice Waveform run at 120fps directly on Flutter Canvas and inline React SVG."
+- **Tweet 4 (Single `design_tokens.json`):**
+  "3/ Five high-contrast tokens (#FF2A6D Crimson Pulse, #00D2FF, #07080D Obsidian, #D9D9D9, #FFFFFF) power Light & Dark parity across Flutter, Tailwind, and Figma Variables."
+- **Tweet 5 (Calm Open-Source Takeaway):**
+  "4/ We open-sourced 60 complete production screens (30 Flutter Mobile + 30 React Desktop) so you don't start from scratch. Grab them in the reply below."
+- **Self-Reply Link Block:**
+  "60 free open-source screens on GitHub: https://github.com/ndroidhub/aurex-bank-trade
+  Live 200-screen interactive demo: https://ndroidhub.github.io/aurex-bank-trade/"
+
+--- 3.2 4-IMAGE GRID TWEET TEMPLATE ---
+- **Main Tweet (`Listing/LinkedIn/carousels/carousel_03_viral_mistakes_fixes/slide_01..04.png`):**
+  "5 UI mistakes that quietly kill SaaS retention—and the exact LayoutBuilder, CustomPainter, and design-token fixes we ship in production.
+  Which one do you catch most often in code reviews? #Flutter"
+- **Self-Reply:**
+  "Grab all 60 fixed open-source screens on GitHub: https://github.com/ndroidhub/aurex-bank-trade"
+
+--- 3.3 NATIVE 15s VIDEO TWEET TEMPLATE ---
+- **Main Tweet (`_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png`):**
+  "Daylight Mist (#D9D9D9) to Carbon Obsidian (#07080D) across 300 mobile and 1440×900 desktop screens—synced 1:1 from a single design_tokens.json file."
+- **Self-Reply:**
+  "Test all 300 screens live in your browser: https://ndroidhub.github.io/aurex-bank-trade/"
+
+--- 3.4 VIRAL MEME TWEET TEMPLATE ---
+- **Main Tweet (`_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png`):**
+  "Nothing wakes up an engineering lead faster than a surprise cloud billing spike. Clear quota telemetry and interactive storage sliders aren't optional UX anymore."
+- **Self-Reply:**
+  "Inspect our zero-package telemetry & 60 free screens: https://github.com/ndroidhub/aurex-bank-trade"
+================================================================================
+
+================================================================================
+HELPFRU.COM EDITORIAL & FREE STARTER BRIDGE (PASSIVE SEO JUICE FUNNEL)
+================================================================================
+- Live Interactive Preview, Code Snippets & Setup Guide:
+  https://helpfru.com/ui-kits/aurex-bank-trade/
+- Free Starter Kit & Snippet Vault:
+  https://helpfru.com/free-resources/aurex-bank-trade/
+- Final Starter ZIP Download -> Gumroad Pro Checkout:
+  https://helpfru.com/free-resources/aurex-bank-trade/download/ -> https://ndroidhub.gumroad.com/l/aurex-bank-trade
+- GitHub Source Repo:
+  https://github.com/ndroidhub/aurex-bank-trade (Support: ndroidhub@tuta.io)
+================================================================================
+
+================================================================================
+[SMART AUTO-PLACEMENT: VERIFIED DISK MEDIA & GIF PATHS
+AUTO-SYNCED FROM _MANUAL_AI_INBOX/inbox_inventory.json (253 Total Assets)
+RULE: Always use EXACT filename + relative path below (NEVER vague descriptions).
+================================================================================
+
+### Bucket: 01_Common_Storefront_And_Blogs (22 files)
+- File: `01_gumroad_hero_cover_1280x720.png` | [STATIC | 1280x720] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png`
+- File: `02_ui8_figma_creative_market_1600x1200.png` | [STATIC | 1600x1200] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png`
+- File: `03_themeforest_codester_preview_590x300.png` | [STATIC | 590x300] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png`
+- File: `04_themeforest_codester_thumb_80x80.png` | [STATIC | 80x80] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/04_themeforest_codester_thumb_80x80.png`
+- File: `05_linkedin_twitter_wide_cover_1584x396.png` | [STATIC | 1584x396] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/05_linkedin_twitter_wide_cover_1584x396.png`
+- File: `06_article_social_square_1080x1080.png` | [STATIC | 1080x1080] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/06_article_social_square_1080x1080.png`
+- File: `07_logo_brand_presentation_1600x1200.png` | [STATIC | 1600x1200] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/07_logo_brand_presentation_1600x1200.png`
+- File: `08_gumroad_square_thumb_600x600.png` | [STATIC | 600x600] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/08_gumroad_square_thumb_600x600.png`
+- File: `3D_responsive_dashboard_showcase_1de7ac28.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/3D_responsive_dashboard_showcase_1de7ac28.png`
+- File: `Aurex_Bank_and_Trade_UI_3a3ce53d.png` | [STATIC | 3061x1312] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_3a3ce53d.png`
+- File: `Aurex_Bank_and_Trade_UI_66cd82ad.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_66cd82ad.png`
+- File: `Aurex_Bank_and_Trade_UI_c22f8e25.png` | [STATIC | 4096x1024] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_c22f8e25.png`
+- File: `Aurex_Bank_brand_identity_board_fc888ef8.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_brand_identity_board_fc888ef8.png`
+- File: `Aurex_Bank_design_system_present…_087e1562.png` | [STATIC | 2336x1752] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_design_system_present…_087e1562.png`
+- File: `Aurex_Bank_Trade_logo_emblem_ab1d2a41.png` | [STATIC | 2048x2048] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_Trade_logo_emblem_ab1d2a41.png`
+- File: `Aurex_Bank_Trade_UI_Kit_73bc55c3.png` | [STATIC | 2048x2048] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_Trade_UI_Kit_73bc55c3.png`
+- File: `Aurex_Bank_UI_Kit_Showcase_3c681a59.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_UI_Kit_Showcase_3c681a59.png`
+- File: `Developer_blog_cover_engineering…_fc470e5b.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Developer_blog_cover_engineering…_fc470e5b.png`
+- File: `Mobile_mockups_product_render_f121915f.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Mobile_mockups_product_render_f121915f.png`
+- File: `hashnode_cover_1600x840.png` | [STATIC | 1600x840] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/hashnode_cover_1600x840.png`
+- File: `seo_03_three_phone_hero_showcase_1200x675.png` | [STATIC | 1200x675] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_03_three_phone_hero_showcase_1200x675.png`
+- File: `seo_06_desktop_mobile_responsive_mockup_1200x675.png` | [STATIC | 1200x675] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_06_desktop_mobile_responsive_mockup_1200x675.png`
+
+### Bucket: 03_Dribbble (10 files)
+- File: `Aurex_Bank_Trade_UI_Kit_520b06ba.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Aurex_Bank_Trade_UI_Kit_520b06ba.png`
+- File: `Aurex_Bank_UI_Kit_display_3b21103d.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Aurex_Bank_UI_Kit_display_3b21103d.png`
+- File: `Aurex_bank_workspace_UI_design_c5e087be.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Aurex_bank_workspace_UI_design_c5e087be.png`
+- File: `Dual-phone_showcase_with_AI_cards_2c0b0fe0.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Dual-phone_showcase_with_AI_cards_2c0b0fe0.png`
+- File: `Light_and_dark_mode_showcase_da73fdeb.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Light_and_dark_mode_showcase_da73fdeb.png`
+- File: `Mobile_frame_orbited_by_widgets_dde1ab4c.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Mobile_frame_orbited_by_widgets_dde1ab4c.png`
+- File: `Mobile_frames_with_cursor_pointers_a6429756.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Mobile_frames_with_cursor_pointers_a6429756.png`
+- File: `Progress_rings_and_glowing_pills_33bb34fa.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Progress_rings_and_glowing_pills_33bb34fa.png`
+- File: `SaaS_billing_checkout_showcase_118b19e7.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/03_Dribbble/SaaS_billing_checkout_showcase_118b19e7.png`
+- File: `Studio_stage_holding_mobile_frames_fa62d5b5.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Studio_stage_holding_mobile_frames_fa62d5b5.png`
+
+### Bucket: 07_Memes (4 files)
+- File: `Developer_fighting_boilerplate_v…_504eb41c.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/07_Memes/Developer_fighting_boilerplate_v…_504eb41c.png`
+- File: `Developer_reacting_to_scope_creep_a6d2b3f8.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/07_Memes/Developer_reacting_to_scope_creep_a6d2b3f8.png`
+- File: `Engineer_untangling_UI_kit_layouts_02dfea1d.png` | [STATIC | 1152x928] | Path: `_MANUAL_AI_INBOX/07_Memes/Engineer_untangling_UI_kit_layouts_02dfea1d.png`
+- File: `Programmer_holding_phone_with_th…_903803c4.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/07_Memes/Programmer_holding_phone_with_th…_903803c4.png`
+
+### Verified Mechanical Assets on Disk
+- File: `aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4` | [VERIFIED] | Path: `Listing/Dribbble/aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4`
+- File: `aurex-bank-trade_architecture_deck_17s.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_architecture_deck_17s.pdf`
+- File: `aurex-bank-trade_engineering_handbook_20p.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_engineering_handbook_20p.pdf`
+- File: `aurex_reference_sheet_01_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_01_1920x1080.png`
+- File: `aurex_reference_sheet_02_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_02_1920x1080.png`
+- File: `aurex_reference_sheet_03_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_03_1920x1080.png`
+

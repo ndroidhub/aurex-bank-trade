@@ -1,0 +1,511 @@
+================================================================================
+GUMROAD & MARKETPLACES — UNIVERSAL READY-TO-PASTE LISTING TEMPLATE
+================================================================================
+Product: Aurex Bank & Trade — Niche Tagline
+Author / Studio: NdroidHub / NdroidHub Studio (ndroidhub@tuta.io)
+Package ID: com.ndroidhub.aurex-bank-trade
+Live Demo: https://ndroidhub.github.io/aurex-bank-trade/
+GitHub (Free Total Free Screens): https://github.com/ndroidhub/aurex-bank-trade
+Gumroad Direct URL: https://ndroidhub.gumroad.com/l/aurex-bank-trade
+
+================================================================================
+PART 1: GUMROAD STEP-BY-STEP GUIDED LISTING (NEW PRODUCT -> SAVE CHANGES)
+================================================================================
+*(Note: Complete Part 1 from "What are you creating?" through "Share -> Save changes" first. Post-publish Email Workflows, STARTER25 discount code, PPP, and Affiliates are separated into PART 2 below.)*
+
+--------------------------------------------------------------------------------
+STEP 0: "WHAT ARE YOU CREATING?" (NEW PRODUCT SCREEN)
+--------------------------------------------------------------------------------
+1. Name:
+   Aurex Bank & Trade — Niche Tagline (200 Screens: 100 Mobile + 100 Desktop)
+2. Products (Card Selection):
+   Select **Digital product**
+3. Price:
+   `$` **`0`** *(Base Price = 0 so Tier 0 `$0+` Free Starter Kit + Tiers 1–3 work in one product)*
+4. Top-Right Button:
+   Click **`Next: Customize`**
+
+--------------------------------------------------------------------------------
+STEP 1: [TAB 1: PRODUCT] (EXACT TOP-TO-BOTTOM FIELD ORDER)
+--------------------------------------------------------------------------------
+1. Name:
+   Aurex Bank & Trade — Niche Tagline (200 Screens: 100 Mobile + 100 Desktop)
+   *(Optional compact SEO card title < 70 chars: `Aurex Bank & Trade — Short Niche UI Kit (200 Screens)`)*
+2. Description (2,200–2,500 Words — Clean Rich-Ready Format for Gumroad — OR open documentation/GUMROAD_RICH_COPY.html in Chrome for 1-click true Rich-Text paste):
+   ## How to Launch a Production Digital Banking, Wealth & Multi-Asset Trading App in Flutter and React Without Spending 4 Months on UI Engineering
+   Building a commercial Digital Banking, Wealth & Multi-Asset Trading product from a blank repository usually stalls before the first backend endpoint is even deployed. Between aligning mobile navigation patterns in Flutter, building responsive widescreen layouts in React and Tailwind CSS, wiring Light and Dark mode surface tokens, and keeping Figma components synchronized for your design team, most founders and agencies burn 4+ months and $8,000+ in custom UI/UX design before shipping v1. **Aurex Bank & Trade — Multi-Asset Banking, Crypto & Trading UI Kit** by **NdroidHub Studio** removes that entire bottleneck so you can go from idea to a polished, US-market-ready launch this weekend.
+
+   ---
+   [Insert > Image: _MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png (1280×720 Hero Showcase)]
+
+   ## What Makes Aurex Bank & Trade Different from Generic Digital Banking, Wealth & Multi-Asset Trading Templates
+   Most UI kits hand you disconnected mockups or a handful of static mobile screens that break the moment you resize a browser window or switch themes. We engineered **Aurex Bank & Trade** as a unified dual-platform system where every mobile screen (390×844 in Null-Safe Flutter 3.x) pairs 1:1 with a widescreen SaaS desktop screen (1440×900 in React 18, TypeScript, and Tailwind CSS) and a 7-Page Figma Suite (200 total screens). Whether you are searching for a production Flutter Digital Banking, Wealth & Multi-Asset Trading UI kit, a React Tailwind SaaS dashboard template, or an end-to-end Figma design system with synchronized variables, every layer is built to compile cleanly on day one.
+   - **Signature Aesthetic & Contrast Discipline:** Styled with Institutional Slate & Gold Precision using #D4AF37, #10B981, #0A0D14, and #FFFFFF for crisp 1px borders, legible typography (Plus Jakarta Sans + Inter), and zero RenderFlex overflows.
+   - **Built Around Real Digital Banking, Wealth & Multi-Asset Trading Workflows:** Instead of filler cards, every module focuses on Neobank Accounts, Live Orderbooks & Portfolio Analytics UI Kit, including sub-second candlestick depth and multi-currency wire settlement, interactive local state, and custom vector charts.
+   - **US Market Localization Ready:** Pre-populated with USD ($) pricing tiers, realistic US personas, compliant billing flows, and production micro-interactions.
+   - **Try Before You Buy on HelpFru & GitHub:** Explore the full interactive showcase and token breakdown on [HelpFru UI Kit Showcase] https://helpfru.com/ui-kits/aurex-bank-trade/ or grab 60 free open-source starter screens on [HelpFru Free Resources] https://helpfru.com/free-resources/aurex-bank-trade/ before upgrading.
+
+   [Insert > Image / GIF: _MANUAL_AI_INBOX/10_All_Animated_GIFs/aurex_bank_trade_live_demo.gif (720×406 Interactive Dual-Platform Walkthrough)]
+
+   ## Dual-Platform Visual Overview (Mobile Flutter 3.x + Widescreen React SaaS)
+   Rather than forcing your team to reverse-engineer desktop layouts from mobile screenshots, Aurex Bank & Trade gives you dedicated information architecture for both form factors. On mobile, thumb-friendly bottom sheets, gesture drawers, and adaptive cards keep dense Digital Banking, Wealth & Multi-Asset Trading actions effortless. On widescreen desktop, persistent navigation rails, split-pane inspectors, and multi-column Bento analytics surfaces let power users work without constant modal hopping.
+
+   [Insert > Image: _MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png (1600×1200 Dual-Platform UI8 & Desktop/Mobile Overview)]
+
+   ## Complete 200-Screen Module Breakdown
+   Each module is organized into clean, self-contained feature folders so your engineering team can adopt individual flows or ship the entire 200-screen suite in one sprint.
+   ### Mobile Suite (100 Screens • Flutter 3.x • 390×844)
+   1. M01-M04 (001-035): Biometric Vault Splash, Multi-Currency Accounts ($), Instant Wire & Card Controls
+   1. M05-M08 (036-070): Live Equities & Crypto Orderbook, Candlestick Charts, Watchlists & Limit Orders
+   1. M09-M12 (071-100): Tax & Dividend Ledger ($), KYC/AML Verification, Savings Vaults & Pro Billing
+
+   ### Widescreen Desktop Suite (100 Screens • React 18 + Tailwind CSS + Flutter Desktop • 1440×900)
+   1. D01-D04 (D001-D035): 1440x900 Trading Terminal, Split-Pane Orderbook & Portfolio Net Worth Matrix
+   1. D05-D08 (D036-D070): Institutional Treasury Transfers ($), Risk & Margin Telemetry & FX Desk
+   1. D09-D12 (D071-D100): Compliance Audit Trail, API Key Manager, Statements Export & Enterprise RBAC
+
+   [Insert > Image / GIF: _MANUAL_AI_INBOX/10_All_Animated_GIFs/01_behance_cover_808x632.gif (720×564 Light & Dark Mode State Transitions)]
+
+   ## System Architecture, Design Token Sync & Component Hierarchy
+   Clean UI kits fail in production when colors, radii, and spacing live as hardcoded hex values scattered across hundreds of widgets. Aurex Bank & Trade solves this with a single design_tokens.json source of truth that maps directly to Figma Variables, Flutter ThemeExtension, and React Tailwind CSS variables. Changing your brand accent from #D4AF37 to your client's brand color updates every button, chart, badge, and focus ring across all 200 screens in seconds.
+
+   [Insert > Image: _MANUAL_AI_INBOX/06_Diagrams_And_Charts/Aurex_Bank_feature_matrix_compar…_9eac8841.png (1376×768 System Architecture & Design Token Flow)]
+
+   ---
+
+   ## Developer-Ready Design Tokens (Single Source of Truth)
+   Drop the verified design_tokens.json schema straight into your Flutter ThemeData and React Tailwind configuration. Every color, radius, elevation, and typography token stays synchronized across Figma Variables, Dart, and TypeScript.
+
+   ```json
+   {
+     "brand": "NdroidHub Studio",
+     "product": "Aurex Bank & Trade — Multi-Asset Banking, Crypto & Trading UI Kit",
+     "packageId": "com.ndroidhub.aurex-bank-trade",
+     "aesthetic": "Institutional Slate & Gold Precision",
+     "primary": "#D4AF37",
+     "accent": "#10B981",
+     "darkSurface": "#0A0D14",
+     "lightSurface": "#FFFFFF",
+     "fontDisplay": "Plus Jakarta Sans",
+     "fontBody": "Inter",
+     "screens": { "mobile": 100, "desktop": 100, "total": 200 }
+   }
+   ```
+
+   ## What Is Inside Each Tier (Compare Before You Choose)
+   - **Tier 0 ($0+ — Free Starter Kit):** Includes 60 production screens (30 Flutter Mobile + 30 React Desktop), starter Figma token frames, README.md, and an MIT evaluation license.
+   - **Tier 1 ($24 — Figma Design Kit Only):** Complete 7-Page Figma Suite (200 screens, Variables, Auto-Layout 5.0, Light & Dark modes, component library, and typography scale).
+   - **Tier 2 ($39 — Flutter 3.x + React/Tailwind Code Only):** Full 100 Flutter 3.x screens + 100 React 18 TypeScript/Tailwind screens + complete 6-section buyer documentation (Markdown & offline HTML guide).
+   - **Tier 3 ($59 — Complete All-in-One Bundle + Commercial Agency License):** Everything combined — Figma 7-Page Suite + Full Flutter 3.x + Full React 18/Tailwind + Buyer Docs + Commercial Agency License for unlimited client projects.
+
+   [Insert > Image: _MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png (590×300 Design System & Brand Presentation)]
+
+   ## 60-Second Quick Start (Flutter 3.x & React 18 CLI)
+   Both frameworks in Aurex Bank & Trade are pre-configured with clean dependencies and zero deprecated package warnings, so you can boot the mobile app and widescreen SaaS dashboard locally in under a minute:
+
+   ```bash
+   # 1. Clone or unzip the Flutter 3.x Mobile & Desktop Suite
+   flutter pub get
+   flutter analyze
+   flutter run -d chrome
+
+   # 2. Launch the React 18 + TypeScript + Tailwind CSS Widescreen Web App
+   npm install
+   npm run dev
+   npm run build
+   ```
+
+   ## Engineering Standards, Quality Gates & Buyer Documentation
+   Every screen in this kit is engineered to eliminate common production bottlenecks before they reach your codebase:
+   - **Zero Layout Overflows:** All 100 mobile screens (390×844) and 100 widescreen desktop screens (1440×900) use constrained LayoutBuilder, Expanded/Flexible, and responsive breakpoints so text scaling and narrow viewports never break.
+   - **Custom Vector Visualization (OrderbookDepthChartPainter):** Native Flutter CustomPainter and crisp SVG/Tailwind charts render smoothly at 60/120fps with zero heavy third-party charting bloat.
+   - **Full Light & Dark Mode Parity:** Every card, modal, sheet, and navigation rail reads directly from semantic surface tokens (darkSurface and lightSurface) rather than hardcoded hex values.
+   - **6-Section Buyer Documentation Included:** Complete step-by-step setup guide (Markdown + offline interactive HTML) walking you through environment setup, Android applicationId and iOS bundle identifier renaming (com.ndroidhub.aurex-bank-trade), adaptive app launcher icons, theme token customization, and signed Android AAB / iOS IPA / static web release builds.
+
+   ## Semantic CSS Variables & Theme Token Architecture
+   Instead of scattering raw hex codes across stylesheets and components, Aurex Bank & Trade exposes clean Light and Dark CSS variables aligned 1:1 with your Flutter ThemeData and Figma Variables:
+
+   ```css
+   :root {
+     --ndh-primary: #D4AF37;
+     --ndh-accent: #10B981;
+     --ndh-surface: #FFFFFF;
+     --ndh-text: #0F172A;
+     --ndh-font-display: 'Plus Jakarta Sans', sans-serif;
+     --ndh-font-body: 'Inter', sans-serif;
+     --ndh-radius-card: 16px;
+   }
+   ```
+
+   [data-theme='dark'] {
+     --ndh-surface: #0A0D14;
+     --ndh-text: #F8FAFC;
+     --ndh-border: rgba(255, 255, 255, 0.10);
+   }
+
+   [Insert > Image: _MANUAL_AI_INBOX/10_All_Animated_GIFs/aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4 (Interactive Component Micro-Interactions)]
+
+   ---
+
+   ## React 18, TypeScript & Tailwind CSS Production Components
+   On the web side, every widescreen dashboard card uses strict TypeScript interfaces and Tailwind CSS utility tokens aligned 1:1 with your Figma component library:
+
+   ```typescript
+   import React from 'react';
+
+   export interface AssetAllocationBentoCardProps {
+     title: string;
+     metricValue: string;
+     deltaLabel: string;
+     isDark?: boolean;
+   }
+
+   export const AssetAllocationBentoCard: React.FC<AssetAllocationBentoCardProps> = ({
+     title,
+     metricValue,
+     deltaLabel,
+     isDark = true,
+   }) => (
+     <div className={`rounded-2xl border p-5 transition-all ${isDark ? 'bg-[#0A0D14] border-white/10 text-white' : 'bg-white border-slate-200 text-slate-900'}`}>
+       <p className="text-xs font-medium uppercase tracking-wider opacity-70">{title}</p>
+       <div className="mt-2 flex items-baseline justify-between">
+         <span className="text-2xl font-bold tracking-tight">{metricValue}</span>
+         <span className="rounded-full px-2.5 py-0.5 text-xs font-semibold" style={{ backgroundColor: '#D4AF3722', color: '#D4AF37' }}>
+           {deltaLabel}
+         </span>
+       </div>
+     </div>
+   );
+   ```
+
+   ## Frequently Asked Questions (Technical & Licensing)
+   - **Can I use Aurex Bank & Trade for commercial client work?** Yes. Tier 3 (Complete All-in-One Bundle) includes a Commercial Agency License covering unlimited commercial end-products and client deployments without recurring royalties.
+   - **Are Flutter and React screens structurally aligned?** Yes. Both frameworks share the same 1:1 module taxonomy, naming conventions, and design_tokens.json schema so mobile and web teams ship matching experiences simultaneously.
+   - **How do I test the code before upgrading?** Download the Tier 0 $0+ Free Starter Kit or inspect the live GitHub repository and interactive web preview links below.
+   - **Do I receive lifetime updates?** Yes. Every paid tier includes all future token refinements, framework dependency updates, and documentation improvements at no extra cost.
+
+   ## Try Live Before You Buy & Priority Support
+   - Interactive 200-Screen Auto-Adaptive Web Demo (Mobile <-> Desktop): https://ndroidhub.github.io/aurex-bank-trade/
+   - 60 Free Open-Source Screens (30 Mobile + 30 Desktop) on GitHub: https://github.com/ndroidhub/aurex-bank-trade
+   - HelpFru Product Showcase & Token Architecture Guide: https://helpfru.com/ui-kits/aurex-bank-trade/
+   - HelpFru Free Starter Kit & Copy-Paste Code Vault: https://helpfru.com/free-resources/aurex-bank-trade/
+   - Canonical Gumroad Storefront Page: https://ndroidhub.gumroad.com/l/aurex-bank-trade
+   - Priority Support & Custom Inquiries: ndroidhub@tuta.io
+
+   ## Production Folder Architecture & Developer Ergonomics
+
+   Inside the Aurex Bank & Trade package, every screen is organized by domain module across both the Flutter mobile/desktop suite and the React + Tailwind web suite with clean separation between presentation widgets, state models, and theme tokens. Designers working in Figma can inspect named Auto-Layout frames, spacing variables, and typography styles that map one-to-one to Tailwind utility classes and Flutter TextStyle extensions. Engineers can swap the primary accent (#D4AF37) and secondary accent (#10B981) in a single token file and propagate the rebrand across all 200 screens in seconds.
+
+   Every interactive workflow in Aurex Bank & Trade — Multi-Asset Banking, Crypto & Trading UI Kit — from onboarding and search filtering to multi-step drawers, analytics cards, and US billing ($) checkout sheets — ships with realistic seed data, empty states, loading skeletons, and error recovery banners. Instead of wiring mock data by hand or hunting for inconsistent icon packs, your team starts from a cohesive design system engineered for rapid shipping, clean code reviews, and effortless maintenance.
+
+   ## 7-Page Figma Suite Breakdown (Variables, Auto-Layout 5.0 & Component Matrix)
+
+   1. **Page 01 — Cover & System Index (1920×1080):** High-contrast presentation cover, quick-jump directory, and release metadata for client and stakeholder reviews.
+
+   2. **Page 02 — Foundations & Design Tokens:** Complete Institutional Slate & Gold Precision color primitives, semantic Light/Dark surface aliases (#0A0D14 & #FFFFFF), Plus Jakarta Sans / Inter type scale, spacing grid, and elevation shadows.
+
+   3. **Page 03 — Atomic Components & Variants:** Interactive buttons, segmented controls, inputs, badges, modals, drawers, data tables, and toast states with full hover/focus/disabled variants.
+
+   4. **Page 04 — Mobile Screen Flows (390×844):** Organized mobile screens covering onboarding, core Digital Banking, Wealth & Multi-Asset Trading workflows, analytics, and US billing.
+
+   5. **Page 05 — Widescreen Desktop Flows (1440×900):** Full SaaS web dashboards, split-pane inspectors, and multi-column management consoles.
+
+   6. **Page 06 — Vector Charts & Custom Widgets:** Reusable chart shells, KPI Bento cards, and domain-specific visualization frames.
+
+   7. **Page 07 — Changelog & Developer Handoff:** Version history, token mapping notes, and direct links to Flutter and React source files.
+
+   ## Why Teams Choose NdroidHub Studio Dual-Platform Kits
+
+   Most UI templates force you to choose between a mobile-only Flutter starter or a disconnected React admin theme. **NdroidHub Studio** builds both platforms together from day one with identical information architecture, shared design_tokens.json definitions, and verified responsive behavior. Combined with 60 free open-source evaluation screens, full Figma source files, and offline HTML buyer documentation, Aurex Bank & Trade gives founders, agencies, and product engineers a battle-tested foundation that pays for itself on day one of development.
+
+   Whether you are preparing an investor demo, launching a commercial SaaS MVP, or upgrading an existing product interface to Institutional Slate & Gold Precision, this package gives you complete source ownership, clean TypeScript and Null-Safe Dart code, and verified media assets ready for your storefront, pitch deck, and production release.
+
+   ## Store Submission, Rebranding & CI/CD Deployment Readiness
+
+   Shipping to the Apple App Store, Google Play Store, and web hosting requires more than pretty mockups. Aurex Bank & Trade includes step-by-step instructions for updating applicationId and PRODUCT_BUNDLE_IDENTIFIER, generating adaptive launcher icons, configuring environment variables, and running flutter build appbundle --release, flutter build ipa, and npm run build with zero warnings.
+
+   For agencies managing multiple client deployments, our modular token structure lets you clone the repository, swap brand colors (#D4AF37 / #10B981), customize typography, and deploy a white-labeled production build in a single afternoon without touching core layout constraints.
+
+   ## Cross-Platform Token Mapping, Accessibility & Offline Reliability
+
+   Every component in Aurex Bank & Trade — Multi-Asset Banking, Crypto & Trading UI Kit follows a strict semantic naming contract shared between Figma Variables, Flutter ThemeExtension, and Tailwind CSS utility tokens. Surface layers (#0A0D14 dark mode and #FFFFFF light mode), interactive borders, focus rings, and typography scales (Plus Jakarta Sans for display headings and Inter for dense UI copy) are calibrated for crisp readability across Retina mobile displays and widescreen desktop monitors. Semantic semantics, minimum 44×44 tap targets on mobile, keyboard focus states on React desktop views, and resilient offline fallback layouts ensure your Digital Banking, Wealth & Multi-Asset Trading product passes real-world usability and accessibility reviews from day one.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. URL:
+   `ndroidhub.gumroad.com/l/` **`aurex-bank-trade`**
+
+4. Cover:
+   Upload `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png` (`1280×720 px`)
+
+5. Thumbnail:
+   Upload `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/08_gumroad_square_thumb_600x600.png` (`600×600 px` square — Gumroad requires at least `600×600 px`)
+
+6. Product info:
+   - Call to action: Select **`I want this!`**
+   - Summary (shown below CTA, ~180–200 chars):
+     Ship a production-grade Niche Name app in days. Includes 100 Mobile + 100 Widescreen 1440×900 Desktop Flutter 3.x screens (200 total), 200 React + TypeScript + Tailwind routes, and a 7-Page Figma System.
+   - Additional details (`+ Add detail` — 2-column Attribute | Value pairs):
+     1. `Frameworks` | `Flutter 3.x, React 18, TypeScript, Tailwind CSS`
+     2. `Total Screens` | `200 (100 Mobile + 100 Desktop, Light & Dark)`
+     3. `Design System` | `Aesthetic Name + 7-Page Figma Suite & Variables`
+     4. `Documentation` | `Offline HTML Portal (index.html) + BUYER_DOCUMENTATION.md`
+     5. `License & Support` | `Commercial Agency License (Tier 3) | ndroidhub@tuta.io`
+
+7. Integrations:
+   Leave all 3 toggles **OFF** (unchecked).
+
+8. Pricing:
+   - Amount: **`$ 0`**
+   - `Allow customers to pay what they want`: **ON**
+   - `Minimum amount`: **`$ 0`** | `Suggested amount`: **`$ 0`**
+
+9. Versions (`+ Add version` — 4 Variations; leave `Maximum number of purchases` at `∞`):
+   - **Variation 1 (Tier 0 — Free Starter):**
+     * Name: `Free Starter Kit (Free Total Screens + 7-Page Figma) ($0+)`
+     * Description: `Free Mobile Mobile Flutter + Free Desktop Desktop React/Tailwind screens + 7-Page Figma Suite + design_tokens.json.`
+     * Additional amount: `0`
+   - **Variation 2 (Tier 1 — Figma Only):**
+     * Name: `Figma Design Kit ($24)`
+     * Description: `All 200 layered SVG artboards (100 Mobile + 100 Desktop) + 7-Page Figma Suite + Tokens.`
+     * Additional amount: `24`
+   - **Variation 3 (Tier 2 — Code Only):**
+     * Name: `Flutter 3.x + React Code ($39)`
+     * Description: `Full Null-Safe Flutter 3.x + React 18/Tailwind source (200 screens) + Offline Buyer Docs.`
+     * Additional amount: `39`
+   - **Variation 4 (Tier 3 — All-In-One):**
+     * Name: `All-In-One Bundle + Agency License ($59)`
+     * Description: `Complete Flutter + React + Figma Kit (200 screens) + Docs + Commercial Agency License.`
+     * Additional amount: `59`
+
+10. Settings:
+    *(Leave all 7 toggles OFF/unchecked — nothing needs to be turned ON here; leave `Custom domain` blank.)*
+    Click **`Save and continue`**.
+
+--------------------------------------------------------------------------------
+STEP 2: [TAB 2: CONTENT] (4 VARIATIONS — DROPDOWN + SEO FILE NAME & DESCRIPTION)
+--------------------------------------------------------------------------------
+In the top-right dropdown (`Editing: Untitled`), select each variation one by one, click **`Upload files`**, and fill in the exact **Name** and **Description** below for each uploaded `.zip`:
+
+1. **Variation 1 (`Free Starter Kit (Free Total Screens + 7-Page Figma) ($0+)`):**
+   - Upload File: `Done/00_aurex-bank-trade_Free_Starter_Kit.zip`
+   - Name: `Aurex Bank & Trade Free Starter Kit — Free Total Flutter, React & Figma Screens`
+   - Description: `Isolated Free Total-screen open-source starter (Free Mobile Mobile Flutter 3.x + Free Desktop Desktop React/Tailwind screens), 7-Page Figma Community Suite, design_tokens.json, and Figma_Import_Guide.md.`
+
+2. **Variation 2 (`Figma Design Kit ($24)`):**
+   - Upload File: `Done/01_aurex-bank-trade_figma_design_kit.zip`
+   - Name: `Aurex Bank & Trade Figma Design Kit — 200 Mobile & Desktop Artboards`
+   - Description: `All 200 layered vector SVG artboards (100 Mobile 390x844 + 100 Widescreen 1440x900 Desktop), 7-Page Figma Suite, design_tokens.json (Figma Variables), and Figma_Import_Guide.md.`
+
+3. **Variation 3 (`Flutter 3.x + React Code ($39)`):**
+   - Upload File: `Done/02_aurex-bank-trade_flutter_and_react_code_only.zip`
+   - Name: `Aurex Bank & Trade Source Code — 200 Flutter 3.x & React Tailwind Screens`
+   - Description: `Complete Null-Safe Flutter 3.x source (100 Mobile + 100 Desktop, tests, zero pop-ups), React 18 + TypeScript + Tailwind CSS routes, BUYER_DOCUMENTATION.md, and offline documentation/index.html.`
+
+4. **Variation 4 (`All-In-One Bundle + Agency License ($59)`):**
+   - Upload File: `Done/03_aurex-bank-trade_complete_all_in_one_bundle.zip`
+   - Name: `Aurex Bank & Trade Complete All-In-One Bundle + Commercial Agency License`
+   - Description: `Everything in Tiers 1 & 2 (all 200 Flutter 3.x, React/Tailwind, and Figma screens), offline HTML/Markdown Buyer Docs, and COMMERCIAL_AGENCY_LICENSE.md for unlimited personal and client projects.`
+
+*(Delete any leftover empty `Untitled` folder if present, then switch to `Receipt` tab.)*
+
+--------------------------------------------------------------------------------
+STEP 3: [TAB 3: RECEIPT]
+--------------------------------------------------------------------------------
+1. Button text (`<= 26` characters):
+   `Access Aurex Files`
+
+2. Custom message (`<= 500` characters):
+   Thank you for grabbing Aurex Bank & Trade by NdroidHub Studio! Extract your .zip archive and open BUYER_DOCUMENTATION.md or documentation/index.html for step-by-step setup.
+
+   • Try all 200 dual-platform screens live in your browser: https://ndroidhub.github.io/aurex-bank-trade/
+   • Downloaded the Free Starter Kit? Use code STARTER25 for 25% OFF the full 200-screen bundle ($24 / $39 / $59): https://ndroidhub.gumroad.com/l/aurex-bank-trade
+
+   Need help? Email ndroidhub@tuta.io.
+
+3. Failed payment message (`<= 500` characters — STRICTLY PLAIN TEXT ONLY: ZERO EMAILS, ZERO URLS, ZERO HTML):
+   Your payment for Aurex Bank & Trade by NdroidHub Studio could not be processed. Please update your payment method using the link below to complete your order and unlock instant access to your files. Thank you for choosing NdroidHub Studio.
+
+--------------------------------------------------------------------------------
+STEP 4: [TAB 4: SHARE]
+--------------------------------------------------------------------------------
+1. Category:
+   `Best Matching Gumroad Category` *(e.g., `Design > UI & Web > Figma` or `Software Development > Templates`)*
+
+2. Tags (10 high-intent tags, `2–20` characters each):
+   `flutter ui kit`, `react tailwind`, `figma design system`, `ui kit`, `figma ui kit`, `saas dashboard`, `mobile app template`, `dark mode ui`, `Niche Tag 1`, `Niche Tag 2`
+
+3. Toggles:
+   - **`Display your product's 1-5 star rating to prospective customers`**: **ON**
+   - `This product contains content meant only for adults, including the preview`: **OFF**
+
+4. Top-Right Button:
+   Click **`Save changes`** (and **`Publish and continue`** when ready).
+
+================================================================================
+PART 2: POST-PUBLISH CRO, PPP, AFFILIATES & 3-EMAIL DRIP (AFTER SAVE CHANGES)
+================================================================================
+- Gumroad Dashboard Quick Toggles:
+  * Purchasing Power Parity (PPP): ON (Settings -> Payments -> PPP).
+  * 30% Partner Affiliate Program: ON -> `https://ndroidhub.gumroad.com/affiliates` (30% commission per referred sale).
+  * Upgrade Discount Code: `STARTER25` (25% OFF for Tier 1 `$24`, Tier 2 `$39`, and Tier 3 `$59` — valid for `$0+` Free Starter downloaders).
+
+- 3-Email Automated Drip Sequence (Gumroad -> Workflows -> Trigger: Purchased Tier 0 `$0+` Free Starter):
+  * EMAIL 1 (Delay: Immediate / 0 Hours):
+    Subject: Your Free Total Free Aurex Bank & Trade Screens + Live 200-Screen Web Demo
+    Body:
+    "Hey there — thanks for grabbing the Aurex Bank & Trade Free Starter Kit from NdroidHub Studio!
+
+    Inside your ZIP you'll find Free Mobile core Mobile Flutter 3.x screens, Free Desktop functional Desktop React + Tailwind screens, and our 7-Page Figma Community Suite with design_tokens.json.
+
+    While you unzip it, you can also click through all 200 dual-platform screens live in your browser (zero install needed):
+    https://ndroidhub.github.io/aurex-bank-trade/
+
+    Reply anytime if you hit any setup snags.
+    — NdroidHub Studio (ndroidhub@tuta.io)"
+
+  * EMAIL 2 (Delay: 48 Hours):
+    Subject: Quick architecture tip + 25% off the full 200-screen kit
+    Body:
+    "Hey — quick tip if you're inspecting the ThemeExtension & responsive layout architecture in the Aurex Bank & Trade starter:
+
+    Keep your semantic surface and accent tokens inside `ThemeExtension` (Flutter) and CSS variables (`design_tokens.json` in React/Tailwind) so Light and Dark modes stay 1:1 synced at 60 FPS without hardcoded hex overrides.
+
+    If you want all 200 production screens (100 Mobile + 100 Widescreen 1440x900 Desktop, 200 layered SVG artboards, and Commercial Agency License), you can use code `STARTER25` for 25% off any paid tier:
+    https://ndroidhub.gumroad.com/l/aurex-bank-trade
+
+    — NdroidHub Studio"
+
+  * EMAIL 3 (Delay: 5 Days):
+    Subject: Need a custom Flutter / React / Figma sprint for your team?
+    Body:
+    "Hey — hope the Free Total free Aurex Bank & Trade screens saved you some sprint time this week!
+
+    If your team needs a custom Figma Design System, Dual-Platform SaaS UI Kit (Mobile + 1440x900 Desktop), or a production Flutter 3.x + React/Tailwind frontend sprint with zero RenderFlex overflows, we take on fixed-price builds at 0% platform commission on Contra:
+    https://contra.com/ndroidhub
+
+    Or just reply directly to ndroidhub@tuta.io with your scope.
+    — NdroidHub Studio"
+
+================================================================================
+PART 3: CODESTER, UI8.NET & CREATIVE MARKET LISTINGS (THEMEFOREST PAUSED)
+================================================================================
+
+[CODESTER]
+- Item Title: Aurex Bank & Trade — Niche Tagline Flutter 3.x + React UI Kit (200 Screens: 100 Mobile + 100 Desktop)
+- Inline Preview Image (590x300): _MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png
+- Thumbnail (80x80): _MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/04_themeforest_codester_thumb_80x80.png
+- Live Demo URL: https://ndroidhub.github.io/aurex-bank-trade/
+- Key Features:
+  * 100 Null-Safe Flutter 3.x screens verified with zero RenderFlex overflows
+  * 100 Modular React 18 + TypeScript + Tailwind CSS widescreen (1440×900) routes
+  * Full Light Mode and Dark Mode (#07080D / #FF2A6D) parity
+  * 100% US Market Localization (USD $, US personas, US compliance & payment flows)
+  * 6-Section Offline Buyer Documentation (documentation/index.html & BUYER_DOCUMENTATION.md)
+  * Commercial Agency License option for unlimited client projects
+- Requirements: Flutter SDK 3.2+, Dart 3.2+, Node.js 18+ (for React/Tailwind kit), Android Studio / Xcode.
+- 15 Tags:
+  flutter, flutter ui kit, react, tailwind css, typescript, figma, dark mode, saas template, mobile app, desktop dashboard, ios ui, android ui, Niche Tag 1, Niche Tag 2, Niche Tag 3
+
+[UI8.NET & CREATIVE MARKET]
+- Item Title: Aurex Bank & Trade — 200-Screen Niche Name Design System (Figma + Flutter + React)
+- Hero Cover (1600x1200): _MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png
+- Highlights:
+  * 200 layered vector SVG artboards (100 Mobile 390×844 + 100 Widescreen 1440×900 Desktop)
+  * 7-Page Figma Community & Pro Architecture + Tokens Studio JSON (design_tokens.json)
+  * Authentic 24×24 vector icons
+  * Full Flutter 3.x + React/Tailwind implementation included in Complete Bundle
+- 15 Tags:
+  ui kit, figma, design system, dark mode, flutter, react, tailwind, figma variables, mobile app, dashboard, saas ui, Niche Tag 1, Niche Tag 2, Niche Tag 3, Niche Tag 4
+================================================================================
+
+================================================================================
+HELPFRU.COM EDITORIAL & FREE STARTER BRIDGE (PASSIVE SEO JUICE FUNNEL)
+================================================================================
+- Live Interactive Preview, Code Snippets & Setup Guide:
+  https://helpfru.com/ui-kits/aurex-bank-trade/
+- Free Starter Kit & Snippet Vault:
+  https://helpfru.com/free-resources/aurex-bank-trade/
+- Final Starter ZIP Download -> Gumroad Pro Checkout:
+  https://helpfru.com/free-resources/aurex-bank-trade/download/ -> https://ndroidhub.gumroad.com/l/aurex-bank-trade
+- GitHub Source Repo:
+  https://github.com/ndroidhub/aurex-bank-trade (Support: ndroidhub@tuta.io)
+================================================================================
+
+
+================================================================================
+[LOCKED RULE: EXACT FILENAME + AUTO-SYNC FROM _MANUAL_AI_INBOX/inbox_inventory.json]
+Always reference exact `filename` + `relative_path` from `_MANUAL_AI_INBOX/inbox_inventory.json` (synced automatically by `inbox_scanner.py`).
+================================================================================
+
+================================================================================
+[SMART AUTO-PLACEMENT: VERIFIED DISK MEDIA & GIF PATHS
+AUTO-SYNCED FROM _MANUAL_AI_INBOX/inbox_inventory.json (253 Total Assets)
+RULE: Always use EXACT filename + relative path below (NEVER vague descriptions).
+================================================================================
+
+### Bucket: 01_Common_Storefront_And_Blogs (22 files)
+- File: `01_gumroad_hero_cover_1280x720.png` | [STATIC | 1280x720] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/01_gumroad_hero_cover_1280x720.png`
+- File: `02_ui8_figma_creative_market_1600x1200.png` | [STATIC | 1600x1200] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/02_ui8_figma_creative_market_1600x1200.png`
+- File: `03_themeforest_codester_preview_590x300.png` | [STATIC | 590x300] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/03_themeforest_codester_preview_590x300.png`
+- File: `04_themeforest_codester_thumb_80x80.png` | [STATIC | 80x80] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/04_themeforest_codester_thumb_80x80.png`
+- File: `05_linkedin_twitter_wide_cover_1584x396.png` | [STATIC | 1584x396] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/05_linkedin_twitter_wide_cover_1584x396.png`
+- File: `06_article_social_square_1080x1080.png` | [STATIC | 1080x1080] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/06_article_social_square_1080x1080.png`
+- File: `07_logo_brand_presentation_1600x1200.png` | [STATIC | 1600x1200] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/07_logo_brand_presentation_1600x1200.png`
+- File: `08_gumroad_square_thumb_600x600.png` | [STATIC | 600x600] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/08_gumroad_square_thumb_600x600.png`
+- File: `3D_responsive_dashboard_showcase_1de7ac28.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/3D_responsive_dashboard_showcase_1de7ac28.png`
+- File: `Aurex_Bank_and_Trade_UI_3a3ce53d.png` | [STATIC | 3061x1312] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_3a3ce53d.png`
+- File: `Aurex_Bank_and_Trade_UI_66cd82ad.png` | [STATIC | 1024x1024] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_66cd82ad.png`
+- File: `Aurex_Bank_and_Trade_UI_c22f8e25.png` | [STATIC | 4096x1024] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_and_Trade_UI_c22f8e25.png`
+- File: `Aurex_Bank_brand_identity_board_fc888ef8.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_brand_identity_board_fc888ef8.png`
+- File: `Aurex_Bank_design_system_present…_087e1562.png` | [STATIC | 2336x1752] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_design_system_present…_087e1562.png`
+- File: `Aurex_Bank_Trade_logo_emblem_ab1d2a41.png` | [STATIC | 2048x2048] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_Trade_logo_emblem_ab1d2a41.png`
+- File: `Aurex_Bank_Trade_UI_Kit_73bc55c3.png` | [STATIC | 2048x2048] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_Trade_UI_Kit_73bc55c3.png`
+- File: `Aurex_Bank_UI_Kit_Showcase_3c681a59.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Aurex_Bank_UI_Kit_Showcase_3c681a59.png`
+- File: `Developer_blog_cover_engineering…_fc470e5b.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Developer_blog_cover_engineering…_fc470e5b.png`
+- File: `Mobile_mockups_product_render_f121915f.png` | [STATIC | 2720x1530] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/download/Mobile_mockups_product_render_f121915f.png`
+- File: `hashnode_cover_1600x840.png` | [STATIC | 1600x840] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/hashnode_cover_1600x840.png`
+- File: `seo_03_three_phone_hero_showcase_1200x675.png` | [STATIC | 1200x675] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_03_three_phone_hero_showcase_1200x675.png`
+- File: `seo_06_desktop_mobile_responsive_mockup_1200x675.png` | [STATIC | 1200x675] | Path: `_MANUAL_AI_INBOX/01_Common_Storefront_And_Blogs/seo_06_desktop_mobile_responsive_mockup_1200x675.png`
+
+### Bucket: 06_Diagrams_And_Charts (6 files)
+- File: `Aurex_Bank_feature_matrix_compar…_9eac8841.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Aurex_Bank_feature_matrix_compar…_9eac8841.png`
+- File: `Aurex_Bank_token-to-code_archite…_1ecae27b.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Aurex_Bank_token-to-code_archite…_1ecae27b.png`
+- File: `Design_token_anatomy_presentation_88bccdaa.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Design_token_anatomy_presentation_88bccdaa.png`
+- File: `Engineering_hours_saved_metrics_…_aa2a7937.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Engineering_hours_saved_metrics_…_aa2a7937.png`
+- File: `Mobile_and_Desktop_Parity_Benchmark_ba117ff6.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Mobile_and_Desktop_Parity_Benchmark_ba117ff6.png`
+- File: `Pipeline_nodes_with_luminous_trails_a0f288da.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/06_Diagrams_And_Charts/Pipeline_nodes_with_luminous_trails_a0f288da.png`
+
+### Bucket: 03_Dribbble (10 files)
+- File: `Aurex_Bank_Trade_UI_Kit_520b06ba.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Aurex_Bank_Trade_UI_Kit_520b06ba.png`
+- File: `Aurex_Bank_UI_Kit_display_3b21103d.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Aurex_Bank_UI_Kit_display_3b21103d.png`
+- File: `Aurex_bank_workspace_UI_design_c5e087be.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Aurex_bank_workspace_UI_design_c5e087be.png`
+- File: `Dual-phone_showcase_with_AI_cards_2c0b0fe0.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Dual-phone_showcase_with_AI_cards_2c0b0fe0.png`
+- File: `Light_and_dark_mode_showcase_da73fdeb.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Light_and_dark_mode_showcase_da73fdeb.png`
+- File: `Mobile_frame_orbited_by_widgets_dde1ab4c.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Mobile_frame_orbited_by_widgets_dde1ab4c.png`
+- File: `Mobile_frames_with_cursor_pointers_a6429756.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Mobile_frames_with_cursor_pointers_a6429756.png`
+- File: `Progress_rings_and_glowing_pills_33bb34fa.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Progress_rings_and_glowing_pills_33bb34fa.png`
+- File: `SaaS_billing_checkout_showcase_118b19e7.png` | [STATIC | 1376x768] | Path: `_MANUAL_AI_INBOX/03_Dribbble/SaaS_billing_checkout_showcase_118b19e7.png`
+- File: `Studio_stage_holding_mobile_frames_fa62d5b5.png` | [STATIC | 1200x896] | Path: `_MANUAL_AI_INBOX/03_Dribbble/Studio_stage_holding_mobile_frames_fa62d5b5.png`
+
+### Verified Mechanical Assets on Disk
+- File: `aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4` | [VERIFIED] | Path: `Listing/Dribbble/aurex_bank_trade_agency_lets_talk_footer_1956x366.mp4`
+- File: `aurex-bank-trade_architecture_deck_17s.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_architecture_deck_17s.pdf`
+- File: `aurex-bank-trade_engineering_handbook_20p.pdf` | [VERIFIED] | Path: `Listing/Scribd_SlideShare/aurex-bank-trade_engineering_handbook_20p.pdf`
+- File: `aurex_reference_sheet_01_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_01_1920x1080.png`
+- File: `aurex_reference_sheet_02_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_02_1920x1080.png`
+- File: `aurex_reference_sheet_03_1920x1080.png` | [VERIFIED] | Path: `Shorts_Reels/00_video_reference_sheets/aurex_reference_sheet_03_1920x1080.png`
+
